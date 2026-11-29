@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="IREI's plain-language glossary of money, community housing and impact investing. Search 20 easy definitions or browse from A to Z.">
+<title>Glossary: Money, Homes & People | IREI Canada</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#1e6359;--dark:#154840;--deep:#0e3028;--gold:#d4a017;--cream:#faf8f3;--ink:#1c1c1c;--muted:#4b5853;--border:#d4ddd6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.55 'Karla',Arial,sans-serif}a{color:var(--teal)}a:hover{text-decoration-thickness:2px}
+.skip{position:absolute;left:-9999px;top:8px;background:white;padding:10px;z-index:10}.skip:focus{left:8px}
+header{background:var(--deep);color:white;padding:18px max(22px,calc((100% - 1080px)/2))}header .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}header a{color:white}.brand{font-weight:700;letter-spacing:.12em;text-decoration:none;text-transform:uppercase}.home-link{font-size:16px}
+main{max-width:1080px;margin:auto;padding:54px 22px 92px}.eyebrow{font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.16em;color:var(--teal)}h1,h2,h3{font-family:'Libre Baskerville',Georgia,serif;line-height:1.25}h1{font-size:clamp(32px,5vw,54px);margin:13px 0 12px}h2{font-size:23px;margin:0 0 12px}.intro{font-size:21px;max-width:720px;color:var(--muted);margin-bottom:34px}.controls{border:1px solid var(--border);border-radius:12px;background:#fff;padding:22px;margin-bottom:26px}.controls label{font-size:16px;font-weight:700;display:block;margin-bottom:8px}.search{width:100%;padding:14px 16px;font:inherit;border:2px solid var(--border);border-radius:8px;color:var(--ink)}.search:focus{border-color:var(--teal)}.small-heading{font-size:15px;font-weight:700;margin:22px 0 10px}.letters,.categories{display:flex;gap:6px;flex-wrap:wrap}.letters button,.categories button,.clear{font:700 15px 'Karla',sans-serif;background:#fff;color:var(--deep);border:1px solid #b4c7bc;border-radius:6px;cursor:pointer;min-width:38px;min-height:40px;padding:7px 10px}.letters button[aria-pressed=true],.categories button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}.letters button:disabled{opacity:.35;cursor:not-allowed;background:#f1f3f0;color:#53645d}.letters button:focus-visible,.categories button:focus-visible,.search:focus-visible,.clear:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #b17c00;outline-offset:3px}.status{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;color:var(--muted);font-size:16px}.clear{background:transparent}.entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.entry{background:white;border:1px solid var(--border);border-radius:12px;padding:25px;scroll-margin-top:24px}.topic{color:var(--teal);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.entry h2{margin:8px 0 14px}.definition{font-size:21px;font-weight:700;line-height:1.4;margin:0 0 18px}.example{background:#eef3ed;border-left:4px solid var(--teal);padding:14px 16px;border-radius:5px;font-size:17px}.example strong{display:block;margin-bottom:4px}.entry details{margin-top:17px;border-top:1px solid var(--border);padding-top:12px;font-size:16px;color:var(--muted)}summary{color:var(--teal);font-weight:700;cursor:pointer;min-height:30px}.entry details p{margin:10px 0 2px}.empty{background:#fff;border:1px solid var(--border);border-radius:12px;padding:24px}.note{font-size:15px;color:var(--muted);margin-top:35px;max-width:770px}footer{background:var(--deep);padding:25px 22px;text-align:center;color:white;font-size:15px}footer a{color:#fff}
+@media(max-width:700px){main{padding-top:35px}.entries{grid-template-columns:1fr}.controls{padding:16px}.entry{padding:20px}.letters{gap:5px}.letters button{flex:0 0 40px}.intro{font-size:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to glossary</a>
+<header><div class="bar"><a class="brand" href="index.html">IREI Canada</a><a class="home-link" href="index.html">← Back to the website</a></div></header>
+<main id="main">
+<p class="eyebrow">IREI Learning · First 20 words</p>
+<h1>What does that mean?</h1>
+<p class="intro">Big words. Simple explanations. Find a word, pick a letter, or explore money, homes and investing—one idea at a time.</p>
+<section class="controls" aria-label="Find a definition">
+<label for="word-search">Find a word</label>
+<input class="search" type="search" id="word-search" placeholder="Try bond, home, money…" autocomplete="off">
+<p class="small-heading" id="letters-title">Choose a letter</p>
+<div class="letters" id="letters" role="group" aria-labelledby="letters-title"></div>
+<p class="small-heading" id="topics-title">Or choose a topic</p>
+<div class="categories" id="categories" role="group" aria-labelledby="topics-title"></div>
+</section>
+<div class="status"><p id="count" role="status" aria-live="polite"></p><button class="clear" type="button" id="clear">Show all 20 words</button></div>
+<section class="entries" id="entries" aria-label="Glossary definitions"></section>
+<p class="note">These short explanations are for learning, not financial advice. The “Learn a little more” sections explain important details. Government programs and their rules can change; always check an official program page before applying.</p>
+</main>
+<footer>© 2026 IMPACT Real Estate Infrastructure Canada · <a href="index.html">Home</a></footer>
+<script>
+'use strict';
+const terms=[["Affordable Housing","Housing","A home you can pay for and still buy food and other things you need.","You pay rent, then still have money for dinner.","CMHC often uses housing costs below 30% of a household's income before taxes as a general guide. Different programs use different rules.","https://www.cmhc-schl.gc.ca/"],["Blended Finance","Funding","Different kinds of money working together to pay for one thing.","Mom brings rice. Dad brings chicken. Grandma brings dessert. Dinner is ready.","A housing project might use a government grant, a bank loan and money from investors together."],["Bond","Investing","You lend money. The borrower promises to pay it back.","You lend $10 for a school garden. The school promises to return it later.","Bonds have agreed repayment rules and often pay interest. You can still lose money."],["Capital","Money","Money you can use to make something happen.","You need $20 to start a lemonade stand. That $20 is your starting money.","Housing organizations need capital to buy, build and repair homes."],["Community Bond","Investing","You lend money to help a community project.","A community centre needs a roof. You lend it $100 to help.","Unlike a donation, the organization promises to pay investors back, often with interest. Repayment is not guaranteed."],["Debt","Money","Money you borrow and must pay back.","You borrow $10 for a sandwich. The sandwich is gone. You still owe $10.","Mortgages and loans are forms of debt."],["Debt Fund","Investing","A shared pot of money that lends money to others.","Ten friends put $10 each into a pot. The pot lends $100 to a bakery.","Borrowers pay back the fund, often with interest. Investors in the fund can still lose money."],["Equity Investment","Investing","You put money into something and own a part of it.","You help buy a pizza shop. Now you own part of the shop, not just a pizza.","Owners can gain money if things go well or lose money if they do not."],["Equity Fund","Investing","People put money together to own parts of things.","Ten friends pool money to own parts of several shops.","An equity fund invests in ownership interests. Unlike a loan, repayment is not promised."],["Government Funding","Funding","Money from government used to help pay for things people need.","Everyone pays taxes. Some of that money helps pay for schools and homes.","In Canada, support may come through programs from CMHC, Build Canada Homes or provincial housing agencies. Rules change.","https://www.cmhc-schl.gc.ca/"],["Grant","Funding","Money you usually do not repay when you follow the rules.","You get $10 for a school project. Use it for the project, not candy.","Grants often come with rules about how the money is spent and reported."],["Guarantee","Funding","Someone promises to help pay if the borrower cannot.","You borrow money for a bike. Mom promises the shop she will pay if you cannot.","A guarantee can make a lender feel safer. The person promising may have to pay."],["Impact Investing","Investing","Trying to make money and help people or the planet at the same time.","You invest in homes for families. You want your money to grow and families to have homes.","Some impact investors accept lower returns; others seek normal market returns. They also look for evidence of positive change."],["Interest","Money","Extra money paid for borrowing money.","You borrow $100 and pay back $105. The extra $5 is interest.","Interest is often written as a percentage and can change the cost of a loan."],["Investment Fund","Investing","A pot of money people put together to invest.","Friends put money in one pot. A manager chooses where it goes.","Funds may buy ownership interests or make loans. Their rules and risks differ."],["Patient Capital","Funding","Money from someone willing to wait longer to be paid back.","You plant an apple tree. Your investor does not demand apples tomorrow.","Patient capital can give a housing organization more time to make a project work."],["Philanthropy","Funding","Giving to help others without asking to make money from it.","Grandma pays for the playground. She does not ask the swings to pay her back.","Donations and grants can support things that cannot afford loan repayments."],["Pooled Community Bonds","Investing","A way to bring borrowing together to help several community projects.","Three community centres need new roofs. They join a shared plan to raise money.","There is no single standard pooled-bond structure. Each arrangement needs clear rules on repayment and risk."],["Portfolio","Stage 1","All the buildings or investments you look after together.","One building is one building. Five buildings are your collection.","IREI Stage 1 helps organizations understand how properties perform together."],["Traditional Investing","Investing","Putting money somewhere mainly to make more money.","You buy part of a lemonade stand because you think it will earn money.","Traditional investors focus on returns and risks. Some also consider social and environmental effects."]];
+const alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+const topics=['All','Money','Funding','Investing','Housing','Stage 1'];
+const search=document.getElementById('word-search');
+const letters=document.getElementById('letters');
+const categories=document.getElementById('categories');
+const entries=document.getElementById('entries');
+const count=document.getElementById('count');
+let activeLetter='All',activeTopic='All';
+function button(label,pressed,onClick,disabled=false){
+ const el=document.createElement('button');
+ el.type='button';el.textContent=label;el.setAttribute('aria-pressed',String(pressed));el.disabled=disabled;
+ el.addEventListener('click',onClick);return el;
+}
+function renderControls(){
+ letters.replaceChildren();
+ letters.append(button('All',activeLetter==='All',()=>{activeLetter='All';render()}));
+ alphabet.forEach(letter=>letters.append(button(letter,activeLetter===letter,()=>{activeLetter=letter;render()},!terms.some(t=>t[0].startsWith(letter)))));
+ categories.replaceChildren();
+ topics.forEach(topic=>categories.append(button(topic,activeTopic===topic,()=>{activeTopic=topic;render()})));
+}
+function render(){
+ renderControls();
+ const query=search.value.trim().toLocaleLowerCase('en-CA');
+ const filtered=terms.filter(t=>(activeLetter==='All'||t[0].startsWith(activeLetter))&&(activeTopic==='All'||t[1]===activeTopic)&&(t.join(' ').toLocaleLowerCase('en-CA').includes(query))).sort((a,b)=>a[0].localeCompare(b[0]));
+ count.textContent=filtered.length+' '+(filtered.length===1?'definition':'definitions')+' found'+(activeLetter==='All'?'':' starting with '+activeLetter)+'.';
+ entries.replaceChildren();
+ if(!filtered.length){const empty=document.createElement('p');empty.className='empty';empty.textContent='No words match. Try another letter, topic or search.';entries.append(empty);return;}
+ filtered.forEach(t=>{
+   const article=document.createElement('article');article.className='entry';article.id='term-'+t[0].toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'');
+   const topic=document.createElement('span');topic.className='topic';topic.textContent=t[1];
+   const title=document.createElement('h2');title.textContent=t[0];
+   const def=document.createElement('p');def.className='definition';def.textContent=t[2];
+   const example=document.createElement('div');example.className='example';
+   const exampleTitle=document.createElement('strong');exampleTitle.textContent='Think of it this way';
+   const exampleText=document.createElement('span');exampleText.textContent=t[3];
+   example.append(exampleTitle,exampleText);
+   const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent='Learn a little more';
+   const more=document.createElement('p');more.textContent=t[4];details.append(summary,more);
+   if(t[5]){const source=document.createElement('p');const a=document.createElement('a');a.href=t[5];a.target='_blank';a.rel='noopener noreferrer';a.textContent='Official information';source.append(a);details.append(source);}
+   article.append(topic,title,def,example,details);entries.append(article);
+ });
+}
+search.addEventListener('input',render);
+document.getElementById('clear').addEventListener('click',()=>{search.value='';activeLetter='All';activeTopic='All';render();search.focus()});
+render();
+</script>
+</body>
+</html>
