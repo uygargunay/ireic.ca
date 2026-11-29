@@ -14,11 +14,11 @@
       "number": 1,
       "category": "Money",
       "title": "Capital",
-      "meaning": "Money or other things you can use to make something happen.",
-      "story": "You need $20 for lemons, sugar and cups before opening your lemonade stand. That is your starting capital.",
-      "housing": "A housing organization needs money, land and materials to build homes.",
+      "meaning": "Money or things you can use to get something done.",
+      "story": "You need $20 for lemons and cups before selling lemonade.",
+      "housing": "A group that builds homes needs money, land and supplies.",
       "sections": {
-        "Learn a little more": "Capital can include land, buildings and money."
+        "Learn a little more": "Capital can be money or things worth money, such as land."
       },
       "instrumentIds": [
         "bch",
@@ -48,11 +48,11 @@
       "number": 2,
       "category": "Money",
       "title": "Public Capital",
-      "meaning": "Money from government used to build or improve things people need.",
-      "story": "Taxes help pay for a neighbourhood playground. Even Grandma can use the swings.",
-      "housing": "Government can provide money or land to help keep rents lower.",
+      "meaning": "Money or property from government used to help people.",
+      "story": "Taxes help pay for a playground. Grandma can use the swings too.",
+      "housing": "A city can give land to a group building homes with lower rents.",
       "sections": {
-        "Learn a little more": "Public resources include taxes, borrowing and public property. Funding has conditions and accountability."
+        "Learn a little more": "Government gets money from taxes and other sources. It must explain how public money is used."
       },
       "instrumentIds": [
         "bch",
@@ -80,11 +80,11 @@
       "number": 3,
       "category": "Money",
       "title": "Private Capital",
-      "meaning": "Money from people or private organizations, rather than government.",
-      "story": "Grandma gives you $10 and your neighbour lends you $10 for your lemonade stand.",
-      "housing": "Banks, foundations and investors can help buy, build or repair homes.",
+      "meaning": "Money from people and businesses rather than government.",
+      "story": "Grandma gives you $10. A neighbour lends you another $10.",
+      "housing": "People, banks and charities can help pay for new homes.",
       "sections": {
-        "Learn a little more": "Private capital can seek returns, community benefits or both."
+        "Learn a little more": "Some people give money away; others expect it back or hope to earn more."
       },
       "instrumentIds": [
         "nmf",
@@ -112,11 +112,11 @@
       "number": 4,
       "category": "Investing",
       "title": "Philanthropy",
-      "meaning": "Giving money or other things to help others without expecting anything back for yourself.",
-      "story": "Grandma gives you $10 for your lemonade stand. She just wants you to succeed.",
-      "housing": "Grandma donates land to a charity to build affordable homes.",
+      "meaning": "Giving to help others without asking for money back.",
+      "story": "Grandma pays for a playground. She doesn't charge the swings rent.",
+      "housing": "Someone gives land to a charity to build homes.",
       "sections": {
-        "Learn a little more": "Gifts may include money, property or time. Charitable gifts may qualify for tax benefits."
+        "Learn a little more": "People can give money, land or time. Some gifts to charities can lower the giver's taxes."
       },
       "instrumentIds": [
         "mcconnell"
@@ -141,11 +141,11 @@
       "number": 5,
       "category": "Investing",
       "title": "Traditional Investing",
-      "meaning": "Using your money to try to make more money.",
-      "story": "Two lemonade stands need money. You choose the one you think will earn you more.",
-      "housing": "You buy an apartment building mainly to earn rental income or a gain on sale.",
+      "meaning": "Using money mainly to try to earn more money.",
+      "story": "Two lemonade stands need money. You choose the one you think will earn more.",
+      "housing": "Someone buys a building to earn money from rent or sell it later for more.",
       "sections": {
-        "Learn a little more": "Investors consider risk and return; they may also care about people and the environment."
+        "Learn a little more": "You could earn money or lose it. Some investors also care about people and nature."
       },
       "instrumentIds": [
         "boardwalk"
@@ -170,11 +170,11 @@
       "number": 6,
       "category": "Investing",
       "title": "Impact Investing",
-      "meaning": "Using your money to make money and make the world a little better.",
-      "story": "One lemonade stand might earn you $10; another $7 and help people with disabilities find jobs. You choose the second.",
-      "housing": "You invest $100 in affordable housing hoping to earn $5 while helping families afford rent, rather than a different investment hoping to earn $8.",
+      "meaning": "Using money to try to earn more and help people or nature.",
+      "story": "One stand might earn you $10. Another might earn $7 and create jobs for people with disabilities.",
+      "housing": "Someone puts money into homes with lower rents and hopes to earn money too.",
       "sections": {
-        "Learn a little more": "Impact investors seek measurable benefits and financial returns. Some accept lower returns; others target market returns. Individuals, foundations, pensions, family offices and governments can participate. Returns are not guaranteed."
+        "Learn a little more": "Some investors accept smaller earnings because helping people matters. Others want usual earnings. Both want to see proof of the good done. Nobody is promised a profit."
       },
       "instrumentIds": [
         "nmf",
@@ -202,11 +202,11 @@
       "number": 7,
       "category": "Investing",
       "title": "Social Finance",
-      "meaning": "Finding ways to use money to help solve problems in society.",
-      "story": "Grandma donates, a neighbour lends and government helps pay for a playground.",
-      "housing": "Governments, charities, banks and investors work together to create affordable homes.",
+      "meaning": "Finding ways to use money to solve problems people face.",
+      "story": "Grandma gives money, a neighbour lends money and the town helps pay for a playground.",
+      "housing": "Different groups help pay for homes families can afford.",
       "sections": {
-        "Learn a little more": "Social finance includes impact investments, community bonds and other financial tools."
+        "Learn a little more": "This can include gifts, loans and investments, meaning money put into something to try to earn more."
       },
       "instrumentIds": [
         "sff"
@@ -231,15 +231,15 @@
       "number": 8,
       "category": "Funding",
       "title": "Grant",
-      "meaning": "Money you are given for a reason and usually do not have to pay back.",
-      "story": "Grandma gives you $20 for school supplies, not a toy dinosaur. Sorry, dinosaur.",
-      "housing": "Government gives a housing organization money to build affordable homes, subject to agreed conditions.",
+      "meaning": "Money given for a reason that you usually do not repay.",
+      "story": "Grandma gives you $20 for school supplies, not a toy dinosaur.",
+      "housing": "Government gives a group money to build homes with lower rents.",
       "sections": {
-        "Learn a little more": "Government grants use public revenues and require accountability. Foundations may use donations and investment earnings. Apply with a plan, budget and evidence; breach may trigger repayment.",
-        "Where does the money come from?": "Public grants draw on taxes and other government revenues; foundations use donations and investment income. Impact funds may distribute grants only where their mandate permits.",
-        "How do you get it?": "Submit a plan, budget, financial evidence and intended outcomes.",
-        "What are your responsibilities?": "Use money for the agreed purpose; report spending and affordability. Breaches may require repayment.",
-        "How does it benefit the public?": "Build or preserve homes and demonstrate public value."
+        "Learn a little more": "You must follow the rules. If you break them, you may have to return the money.",
+        "Where does the money come from?": "Taxes and other government money, or money from charities.",
+        "How do you get it?": "Explain what you want to do, how much it costs and who it helps.",
+        "What are your responsibilities?": "Spend it as agreed and show where it went.",
+        "How does it benefit the public?": "It can help build or repair homes."
       },
       "instrumentIds": [
         "vancity",
@@ -267,15 +267,15 @@
       "number": 9,
       "category": "Funding",
       "title": "Subsidy",
-      "meaning": "Money or other help that makes something cost less for someone.",
+      "meaning": "Help that makes something cheaper for someone.",
       "story": "Ice cream costs $5. You have $2. Grandma pays $3.",
-      "housing": "Rent is $1,500. A family can afford $900; a hypothetical subsidy covers $600. Actual subsidies follow program rules.",
+      "housing": "Rent is $1,500. A family pays $900 and a program pays $600 in this made-up example.",
       "sections": {
-        "Learn a little more": "Public budgets or cross-subsidies can support rents. Eligibility may depend on income, household size, rent and program rules. Report changes and meet conditions. Stable housing can support health and employment.",
-        "Where does the money come from?": "Public budgets, donations or cross-subsidy from other rents.",
-        "How do you get it?": "Programs assess income, household size, rent, operating costs and available budgets. Apply with evidence of eligibility.",
-        "What are your responsibilities?": "Report changes in income and household circumstances; operators report rents and expenses.",
-        "How does it benefit the public?": "Stable housing can support health, education and employment."
+        "Learn a little more": "Different programs have different rules about who gets help.",
+        "Where does the money come from?": "Government, gifts or money earned from other rents.",
+        "How do you get it?": "Show how much your family earns and pays for rent, if asked.",
+        "What are your responsibilities?": "Tell the program if your income or family size changes.",
+        "How does it benefit the public?": "A stable home can help people stay healthy, study and work."
       },
       "instrumentIds": [
         "chf",
@@ -302,15 +302,15 @@
       "number": 10,
       "category": "Funding",
       "title": "Debt",
-      "meaning": "Money you borrowed and still owe.",
-      "story": "You borrow $10 for lunch. The sandwich is gone. The debt is not.",
-      "housing": "A $1 million building is funded with $300,000 of own money and $700,000 borrowed.",
+      "meaning": "Money you borrowed and still need to pay back.",
+      "story": "You borrow $10 for lunch. The sandwich is gone. You still owe $10.",
+      "housing": "A group buys a $1 million building with $300,000 of its own money and $700,000 borrowed.",
       "sections": {
-        "Learn a little more": "Lenders review income, costs, assets and existing obligations. Repay as agreed; secured assets may be at risk if you default.",
-        "Where does the money come from?": "Banks use deposits and other funding; governments use public resources; debt funds use investor capital.",
-        "How do you get it?": "Lenders assess rental income, costs, assets, debt and financial health through underwriting.",
-        "What are your responsibilities?": "Repay on schedule; secured property may be at risk following default.",
-        "How does it benefit the public?": "Borrowing can accelerate housing delivery, but excessive debt threatens sustainability."
+        "Learn a little more": "If you do not pay as promised, there may be extra costs. If a building backs the loan, it could be sold to repay the lender.",
+        "Where does the money come from?": "Banks, government or people who lend money.",
+        "How do you get it?": "Show how much money comes in, how much goes out and how you will pay it back.",
+        "What are your responsibilities?": "Pay the amounts you promised on time.",
+        "How does it benefit the public?": "Borrowing can help build homes sooner, but too much borrowing can cause trouble."
       },
       "instrumentIds": [
         "aclp",
@@ -336,15 +336,15 @@
       "number": 11,
       "category": "Funding",
       "title": "Interest",
-      "meaning": "The extra money you pay for borrowing someone else’s money.",
-      "story": "Grandma lends $100. You repay $105 a year later. Grandma is in banking.",
-      "housing": "A $1 million loan at 5% costs $50,000 a year in interest if the balance stays unchanged.",
+      "meaning": "Extra money you pay for borrowing money.",
+      "story": "Grandma lends $100. You return $105. The extra $5 is interest.",
+      "housing": "If a group owes $1 million all year and pays 5% interest, it pays $50,000 extra that year.",
       "sections": {
-        "Learn a little more": "Rates reflect funding costs, risk, security and term. Lower rates can support affordability. Interest pays for funding and operating costs and may contribute to profit.",
-        "Where does the money come from?": "Interest is paid to lenders, who use it to cover funding costs, operations, losses and potential profit.",
-        "How do you get it?": "Compare rates, term, security, fees and repayment conditions.",
-        "What are your responsibilities?": "Meet interest and principal obligations.",
-        "How does it benefit the public?": "Lower financing costs may support affordability or repairs."
+        "Learn a little more": "The amount depends on the price of borrowing and the rules you agree to.",
+        "Where does the money come from?": "The person borrowing pays it to the person or group lending.",
+        "How do you get it?": "Compare the extra cost, other charges and when payments are due.",
+        "What are your responsibilities?": "Pay the extra money and the borrowed money as agreed.",
+        "How does it benefit the public?": "Lower borrowing costs can leave more money for homes and repairs."
       },
       "instrumentIds": [
         "aclp",
@@ -370,15 +370,15 @@
       "number": 12,
       "category": "Investing",
       "title": "Equity Investment",
-      "meaning": "Putting money into something and becoming one of its owners.",
-      "story": "Grandma puts $40 into a $100 lemonade business and you put $60. You agree to own 40% and 60%.",
-      "housing": "Two investors contribute $600,000 and $400,000 to a debt-free $1 million apartment building.",
+      "meaning": "Putting money into something to own a piece of it.",
+      "story": "Grandma pays $40 and you pay $60 for a $100 lemonade shop. You agree she owns 40%.",
+      "housing": "Two people put $600,000 and $400,000 into a $1 million building with no loan.",
       "sections": {
-        "Learn a little more": "Equity shares gains and losses; there is no guaranteed repayment. Non-profit societies generally cannot issue ownership shares; separate legal structures may be possible subject to restrictions.",
-        "Where does the money come from?": "Individuals, foundations, pensions, family offices and investment funds.",
-        "How do you get it?": "Show finances, risks, management and ownership rights; nonprofit societies generally need separate lawful structures for equity.",
-        "What are your responsibilities?": "Respect investor rights, affordability commitments and community ownership safeguards.",
-        "How does it benefit the public?": "Mission-aligned equity may reduce borrowing needs but returns must be balanced with affordability."
+        "Learn a little more": "Owners may earn or lose money. Groups formed to help people rather than pay profits to owners usually cannot sell ownership shares.",
+        "Where does the money come from?": "People, charities and groups that invest money.",
+        "How do you get it?": "Show what the money buys, who owns what and what could go wrong.",
+        "What are your responsibilities?": "Follow the ownership agreement and promises about rents.",
+        "How does it benefit the public?": "It can reduce the need to borrow, but owners' earnings must not undermine affordable rents."
       },
       "instrumentIds": [
         "nmf",
@@ -404,15 +404,15 @@
       "number": 13,
       "category": "Funding",
       "title": "Interest-Free Loan",
-      "meaning": "Money you borrow and pay back without paying extra interest.",
-      "story": "Grandma lends $100 for a bicycle. You return exactly $100.",
-      "housing": "A $1 million repair loan at zero interest saves $50,000 annually compared with 5%, assuming unchanged balance.",
+      "meaning": "Money you borrow without paying extra for borrowing it.",
+      "story": "Grandma lends $100 for a bike. You return $100.",
+      "housing": "A $100 loan with no interest costs $5 less than one charging $5 interest.",
       "sections": {
-        "Learn a little more": "Principal is repayable. Fees may apply. Seed Funding is a historical published example; current intake not confirmed.",
-        "Where does the money come from?": "Public resources, foundations or mission-driven lenders willing to forgo interest.",
-        "How do you get it?": "Demonstrate purpose, repayment capacity and community outcomes.",
-        "What are your responsibilities?": "Repay principal on schedule; fees and reporting may apply.",
-        "How does it benefit the public?": "Savings may support repairs; repayments can be reused."
+        "Learn a little more": "You still must repay the borrowed money. Other charges may apply.",
+        "Where does the money come from?": "Government, charities or people willing to lend without interest.",
+        "How do you get it?": "Explain why you need money and how you will return it.",
+        "What are your responsibilities?": "Return the borrowed money on time and follow the rules.",
+        "How does it benefit the public?": "More money can go toward repairs or keeping rent low."
       },
       "instrumentIds": [
         "seed"
@@ -439,15 +439,15 @@
       "number": 14,
       "category": "Funding",
       "title": "Forgivable Loan",
-      "meaning": "Money you borrow that you may not have to pay back if you follow the rules.",
-      "story": "Grandma lends $100 for school and forgives it when you finish.",
-      "housing": "A $1 million loan may be forgiven if a housing organization meets agreed affordability conditions for 20 years.",
+      "meaning": "Money you borrow that you may not have to return if you follow the rules.",
+      "story": "Grandma lends $100 for school and says you can keep it if you finish.",
+      "housing": "A group may be allowed to keep some borrowed money if it keeps rents low for 20 years.",
       "sections": {
-        "Learn a little more": "Forgiveness may be gradual or conditional. Breach may trigger repayment. Public funders monitor outcomes.",
-        "Where does the money come from?": "Government budgets or foundation resources.",
-        "How do you get it?": "Show ability to deliver agreed housing outcomes.",
-        "What are your responsibilities?": "Meet conditions for forgiveness; breach may trigger repayment.",
-        "How does it benefit the public?": "Public funding can secure long-term affordability."
+        "Learn a little more": "The amount you no longer owe may grow each year. Breaking rules may mean paying money back.",
+        "Where does the money come from?": "Government or charities.",
+        "How do you get it?": "Explain how you will provide homes and follow the rules.",
+        "What are your responsibilities?": "Keep your promises and show proof.",
+        "How does it benefit the public?": "It can help keep homes affordable for many years."
       },
       "instrumentIds": [
         "coop"
@@ -472,15 +472,15 @@
       "number": 15,
       "category": "Investing",
       "title": "Patient Capital",
-      "meaning": "Money from someone who is willing to wait longer to get paid back or earn a return.",
-      "story": "Grandma lends money to plant an apple tree. She waits until it grows.",
-      "housing": "A non-profit borrows $1 million for 10 years at 3% interest-only to buy and repair an apartment building. Annual interest is $30,000. Total interest is $300,000; year 10 requires $1,030,000 including the $1 million balloon. Plan refinancing or savings before maturity. Illustrative, not an offer.",
+      "meaning": "Money from someone willing to wait longer to get paid back or earn money.",
+      "story": "Grandma helps you plant an apple tree. She waits years for apples.",
+      "housing": "A group borrows $100,000 for ten years. It pays $3,000 extra each year and returns the $100,000 at the end.",
       "sections": {
-        "Learn a little more": "Patient debt may have interest-only, deferred or gradual payments; equity may have a long holding period. Not necessarily cheap. Plan for balloon repayment through savings or refinancing.",
-        "Where does the money come from?": "Governments, foundations, family offices, pensions and investment funds.",
-        "How do you get it?": "Provide forecasts, asset conditions and a credible repayment or exit plan.",
-        "What are your responsibilities?": "Pay agreed interest and plan for maturity through reserves or refinancing.",
-        "How does it benefit the public?": "More time to stabilize homes and finances without immediate repayment pressure."
+        "Learn a little more": "Waiting longer does not always mean cheaper borrowing. In this example the group must plan how to find $100,000 at the end.",
+        "Where does the money come from?": "Government, charities or people investing money.",
+        "How do you get it?": "Show a plan for how and when people will get their money back.",
+        "What are your responsibilities?": "Make agreed payments and save or arrange money for later payments.",
+        "How does it benefit the public?": "More time can help a group repair homes without rushing."
       },
       "instrumentIds": [
         "vancity",
@@ -509,15 +509,15 @@
       "number": 16,
       "category": "Investing",
       "title": "Concessionary Capital",
-      "meaning": "Money offered on more generous terms to help achieve something good.",
-      "story": "A bank asks $5 interest on $100. Grandma asks $2 to help you succeed.",
-      "housing": "A $1 million loan at 2% rather than 5% saves $30,000 annually with unchanged principal.",
+      "meaning": "Money offered with easier rules or lower costs to help people.",
+      "story": "A bank asks $5 extra to lend $100. Grandma asks only $2.",
+      "housing": "If a group owes $1 million all year, paying 2% instead of 5% saves $30,000.",
       "sections": {
-        "Learn a little more": "Providers accept less favourable financial terms relative to comparable alternatives. Benefits should reach the community.",
-        "Where does the money come from?": "Public, charitable or investment resources with a mandate to offer favourable terms.",
-        "How do you get it?": "Explain why ordinary financing is insufficient and what benefits better terms enable.",
-        "What are your responsibilities?": "Meet payment and reporting obligations; demonstrate community benefit.",
-        "How does it benefit the public?": "Reduce financing pressure and preserve affordability."
+        "Learn a little more": "Someone accepts less money or easier payment rules than they normally would.",
+        "Where does the money come from?": "Government, charities or people who want to help.",
+        "How do you get it?": "Explain why cheaper money is needed and who it will help.",
+        "What are your responsibilities?": "Make promised payments and show how people benefited.",
+        "How does it benefit the public?": "Savings can help keep rents lower."
       },
       "instrumentIds": [
         "aclp",
@@ -543,15 +543,15 @@
       "number": 17,
       "category": "Funding",
       "title": "Blended Finance",
-      "meaning": "Using different kinds of money together to make something good happen that might not happen otherwise.",
-      "story": "Grandma brings rice, Dad chicken and the neighbour dessert. Finance can work like a potluck.",
-      "housing": "A $10 million building uses $3 million grant, $5 million mortgage, $1 million impact loan and $1 million own funds.",
+      "meaning": "Using different kinds of money together to make a good project possible.",
+      "story": "Grandma brings rice, Dad brings chicken and a neighbour brings dessert. Together they make dinner.",
+      "housing": "A building uses $3 million given by government, $5 million borrowed from a bank, $1 million from another lender and $1 million saved by the group.",
       "sections": {
-        "Learn a little more": "Public or philanthropic support can mobilize commercial investment. Not every combination of loans is blended finance.",
-        "Where does the money come from?": "Public grants, bank loans, impact investments and organization resources.",
-        "How do you get it?": "Show total costs, rents, operating expenses and how all funders fit together.",
-        "What are your responsibilities?": "Comply with each financing agreement and priority of repayment.",
-        "How does it benefit the public?": "Mobilize private finance without unnecessarily subsidizing private profits."
+        "Learn a little more": "Public or donated money can make other people willing to invest. Not every mix of money counts.",
+        "Where does the money come from?": "Government, banks, investors and the group itself.",
+        "How do you get it?": "Show what the building costs and how each source of money helps.",
+        "What are your responsibilities?": "Follow each agreement and pay money back in the agreed order.",
+        "How does it benefit the public?": "It can make homes possible that ordinary loans alone cannot pay for."
       },
       "instrumentIds": [
         "sff",
@@ -580,15 +580,15 @@
       "number": 18,
       "category": "Investing",
       "title": "Catalytic Capital",
-      "meaning": "Money that helps unlock more money from others.",
-      "story": "Grandma puts in $30 and accepts more risk. Neighbours lend another $70.",
-      "housing": "A foundation provides $2 million on flexible terms, helping attract $8 million more for a $10 million building.",
+      "meaning": "Money that helps persuade other people to put money in too.",
+      "story": "Grandma puts in $30 and agrees to take more of the chance of losing money. Neighbours lend $70.",
+      "housing": "A charity provides $2 million on easier terms, helping a group raise another $8 million.",
       "sections": {
-        "Learn a little more": "Catalytic capital may accept greater risk, lower returns or more time. Guarantees and mortgage insurance can perform a catalytic function without directly supplying capital. Additional financing must be sustainable. Insurance is a catalytic instrument, not a direct capital contribution.",
-        "Where does the money come from?": "Governments, foundations and investors accepting flexible terms or additional risk.",
-        "How do you get it?": "Show the financing gap and why support will unlock investment otherwise unavailable.",
-        "What are your responsibilities?": "Report additional financing and outcomes; manage risk.",
-        "How does it benefit the public?": "Enable viable housing investments that ordinary financing alone cannot support."
+        "Learn a little more": "Someone may accept a greater chance of losing money, smaller earnings or a longer wait. A promise to cover losses can also help others lend.",
+        "Where does the money come from?": "Government, charities or investors willing to take extra chances.",
+        "How do you get it?": "Explain how much money is missing and why this help will attract more.",
+        "What are your responsibilities?": "Show how much extra money came in and what good it did.",
+        "How does it benefit the public?": "It can make a useful housing project possible."
       },
       "instrumentIds": [
         "sff",
@@ -618,15 +618,15 @@
       "number": 19,
       "category": "Funding",
       "title": "Guarantee",
-      "meaning": "Someone promises to pay if you cannot.",
-      "story": "Grandma tells the bicycle shop: if you cannot pay, I will.",
-      "housing": "A guarantor covers specified losses on a $5 million housing loan, helping a bank lend.",
+      "meaning": "A promise to cover agreed payments or losses if someone cannot pay.",
+      "story": "Grandma tells the bike shop: if you cannot pay, I will.",
+      "housing": "Government may promise to cover certain losses for a bank that lends money to build homes.",
       "sections": {
-        "Learn a little more": "The borrower still owes the debt. A guarantee creates a contingent liability and may expose public money to losses.",
-        "Where does the money come from?": "A contingent commitment backed by public or private resources, not necessarily cash upfront.",
-        "How do you get it?": "Apply to guarantor with evidence of repayment capacity and eligible purpose.",
-        "What are your responsibilities?": "Borrower still owes the debt; guarantor may recover payments.",
-        "How does it benefit the public?": "Improve access to financing while managing potential taxpayer losses."
+        "Learn a little more": "The borrower still owes the money. The person making the promise may have to pay.",
+        "Where does the money come from?": "A person, business or government that can afford to keep the promise.",
+        "How do you get it?": "Show how the money will be repaid and why the promise is needed.",
+        "What are your responsibilities?": "Pay as agreed. The person who pays for you may ask you to repay them.",
+        "How does it benefit the public?": "It can help groups borrow, but public money could be lost."
       },
       "instrumentIds": [
         "mlg"
@@ -653,15 +653,15 @@
       "number": 20,
       "category": "Funding",
       "title": "Mortgage Insurance",
-      "meaning": "Insurance that protects a lender if someone cannot repay their property loan.",
-      "story": "Grandma lends money for a house. Insurance covers eligible losses if the borrower defaults.",
-      "housing": "CMHC insures an approved lender’s mortgage, potentially enabling better terms for a rental housing organization.",
+      "meaning": "Protection for the person lending money to buy a building if the borrower cannot repay.",
+      "story": "Grandma lends money for a house. She pays for protection against certain losses if the money is not paid back.",
+      "housing": "Canada Mortgage and Housing Corporation (CMHC) offers this protection to approved lenders.",
       "sections": {
-        "Learn a little more": "The lender provides the loan. Premiums and conditions apply. Insurance protects the lender, not the borrower from losing the building.",
-        "Where does the money come from?": "Lender supplies loan; insurance premiums and insurer resources support loss protection.",
-        "How do you get it?": "Work with a CMHC-approved lender and meet property, borrower and program criteria.",
-        "What are your responsibilities?": "Repay mortgage and comply with conditions; insurance protects lender, not borrower.",
-        "How does it benefit the public?": "Can improve financing access and encourage affordability, accessibility and energy efficiency."
+        "Learn a little more": "A mortgage is a loan backed by a building or land. Insurance costs money and protects the lender, not the person borrowing from losing the building.",
+        "Where does the money come from?": "The lender provides the borrowed money. Insurance charges help pay for covered losses.",
+        "How do you get it?": "Ask a lender approved by CMHC and check the rules.",
+        "What are your responsibilities?": "Pay the loan as promised. The building could be sold if you cannot pay.",
+        "How does it benefit the public?": "It can help groups borrow to build homes that cost less to rent."
       },
       "instrumentIds": [
         "mli"
@@ -688,190 +688,198 @@
     {
       "id": "bch",
       "title": "Build Canada Homes",
-      "type": "Federal public financing",
-      "description": "Flexible financing, contributions, land and partnerships; terms are proposal-specific.",
-      "source": "Federal public resources",
-      "url": "https://buildcanadahomes.canada.ca/",
-      "status": "Intake not confirmed",
-      "verifiedAt": "2026-11-27",
-      "eligibility": "Housing proposals subject to BCH criteria",
-      "application": "Official BCH website",
-      "risks": "Terms and obligations vary; review agreement",
-      "verificationScope": "Program description checked; not an availability guarantee"
+      "type": "Government help to build homes",
+      "description": "BCH helps pay for affordable homes and works with partners. Its portal explains how to send a proposal.",
+      "source": "Government money",
+      "url": "https://www.bch-mc.ca/portal",
+      "status": "Proposal portal is published; check current requirements",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official indexed source reviewed; direct browser access not independently confirmed."
     },
     {
       "id": "aclp",
       "title": "CMHC Apartment Construction Loan Program",
-      "type": "Direct loan",
-      "description": "Low-cost direct construction loans for rental apartments.",
-      "source": "Federal lending resources",
-      "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs",
-      "status": "Listed; intake not confirmed",
-      "verifiedAt": "2026-11-27",
-      "eligibility": "Eligible rental developers and community housing providers",
-      "application": "CMHC program page",
-      "risks": "Terms and obligations vary; review agreement",
-      "verificationScope": "Program description checked; not an availability guarantee"
+      "type": "Loan for building homes",
+      "description": "CMHC lends money at a lower cost to help build rental apartments.",
+      "source": "Government lending money",
+      "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+      "status": "Program listed; check current application availability",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "chf",
       "title": "BC Housing Community Housing Fund",
-      "type": "Capital and operating support",
-      "description": "Mixed-income rental housing; 30% market, 50% RGI, 20% deep subsidy under program rules.",
-      "source": "Provincial public resources",
+      "type": "Help to build and run rental homes",
+      "description": "Helps build homes for people with low or middle incomes. In 100 homes, 30 have market rents, 50 have rents based on income, and 20 receive deeper rent help.",
+      "source": "BC government money",
       "url": "https://www.bchousing.org/partner-services/Building-BC/community-housing-fund",
-      "status": "New proposal intake not announced",
-      "verifiedAt": "2026-11-27",
-      "eligibility": "Eligible community housing projects",
-      "application": "Monitor official proposal page",
-      "risks": "Terms and obligations vary; review agreement",
-      "verificationScope": "Program description checked; not an availability guarantee"
+      "status": "No new application date announced",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "vancity",
-      "title": "Vancity Affordable Housing Accelerator Fund",
-      "type": "Flexible early-stage financing",
-      "description": "Planning, acquisition and pre-construction support; confirm current terms.",
-      "source": "Public and private resources",
-      "url": "https://www.vancitycommunityfoundation.ca/",
-      "status": "verification required",
-      "verifiedAt": null,
-      "eligibility": "Confirm with provider",
-      "application": "Contact provider through official website",
-      "risks": "Terms and obligations vary; review agreement"
+      "title": "Vancity Affordable Community Housing Program",
+      "type": "Grants and lower-cost loans",
+      "description": "Helps community groups plan, buy land and prepare to build affordable homes.",
+      "source": "Vancity, government and investors",
+      "url": "https://vancitycommunityfoundation.ca/affordable-housing/",
+      "status": "Program information published; ask about funding availability",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "nmf",
       "title": "New Market Funds Rental Housing Funds",
-      "type": "Equity investment",
-      "description": "Investment alongside community housing partners; negotiated terms.",
-      "source": "Institutional and other eligible investors",
-      "url": "https://newmarketfunds.ca/",
-      "status": "verification required",
-      "verifiedAt": null,
-      "eligibility": "Confirm with provider",
-      "application": "Contact provider through official website",
-      "risks": "Terms and obligations vary; review agreement"
+      "type": "Money in exchange for part ownership",
+      "description": "Invests alongside community housing groups to provide homes with affordable rents.",
+      "source": "People and organizations that invest",
+      "url": "https://newmarketfunds.ca/new-market-funds-rental-housing-funds/",
+      "status": "Fund information published; contact the provider",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "mcconnell",
       "title": "McConnell Foundation",
-      "type": "Philanthropy and impact investment",
-      "description": "Grants and mission-related investments; confirm eligibility.",
-      "source": "Foundation assets",
-      "url": "https://mcconnellfoundation.ca/",
-      "status": "verification required",
-      "verifiedAt": null,
-      "eligibility": "Confirm with provider",
-      "application": "Contact provider through official website",
-      "risks": "Terms and obligations vary; review agreement"
+      "type": "Gifts and investments",
+      "description": "A charity that gives money and also invests to help people and nature.",
+      "source": "Money owned by the foundation",
+      "url": "https://www.mcconnellfoundation.ca/how-we-invest/our-portfolio/",
+      "status": "Investment examples; not an application page",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "For funding applications, use the Apply menu on the foundation website.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "boardwalk",
       "title": "Boardwalk REIT",
-      "type": "Listed real estate equity",
-      "description": "Example of traditional rental real estate investment, not a housing funding program.",
-      "source": "Public market investors",
-      "url": "https://www.bwalk.com/",
-      "status": "verification required",
-      "verifiedAt": null,
-      "eligibility": "Confirm with provider",
-      "application": "Contact provider through official website",
-      "risks": "Terms and obligations vary; review agreement"
+      "type": "Investment in rental buildings",
+      "description": "An example of a business people can invest in to earn money from rental homes, not a government funding program.",
+      "source": "People buying investments",
+      "url": "https://www.bwalk.com/en-ca/investors",
+      "status": "Example of an investment, not a housing funding program",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "sff",
       "title": "Canada Social Finance Fund",
-      "type": "Wholesale investment",
-      "description": "$755 million federal initiative providing repayable investment through Boann, Realize and CAP Finance.",
-      "source": "Federal resources and mobilized investment",
+      "type": "Government money invested through other groups",
+      "description": "Canada's $755 million program helps groups that make communities better access money they generally need to repay.",
+      "source": "Government and investors",
       "url": "https://www.canada.ca/en/employment-social-development/programs/social-innovation-social-finance/social-finance-fund.html",
-      "status": "Program listed; intermediary availability varies",
-      "verifiedAt": "2026-11-27",
-      "eligibility": "Social-purpose organizations via intermediaries",
-      "application": "Contact participating intermediary",
-      "risks": "Terms and obligations vary; review agreement",
-      "verificationScope": "Program description checked; not an availability guarantee"
+      "status": "Program listed; ask participating investment managers about access",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "coop",
       "title": "CMHC Co-op Housing Development Program",
-      "type": "Repayable and forgivable financing",
-      "description": "Combination of forgivable and low-interest repayable loans.",
-      "source": "Federal public resources",
-      "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs",
-      "status": "Listed; intake not confirmed",
-      "verifiedAt": "2026-11-27",
-      "eligibility": "Eligible rental co-operatives",
-      "application": "CMHC program page",
-      "risks": "Terms and obligations vary; review agreement",
-      "verificationScope": "Program description checked; not an availability guarantee"
+      "type": "Loans for homes run by residents",
+      "description": "Helps build rental housing co-ops, where members help run their housing. Some money must be repaid; some may be kept if rules are followed.",
+      "source": "Government money",
+      "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/co-op-housing-development-program",
+      "status": "Program listed; check current application window",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "mli",
       "title": "CMHC MLI Select",
-      "type": "Mortgage insurance",
-      "description": "Mortgage insurance with incentives; qualifying properties may receive up to 95% financing and 50-year amortization. Standard rental minimum DCR 1.10.",
-      "source": "Lender capital; insurance backed by CMHC",
-      "url": "https://www.cmhc-schl.gc.ca/MLISelect",
-      "status": "Product listed; contact approved lender",
-      "verifiedAt": "2026-11-27",
-      "eligibility": "Eligible multi-unit properties, minimum 5 units generally; points and underwriting apply",
-      "application": "Approved lender",
-      "risks": "Terms and obligations vary; review agreement",
-      "verificationScope": "Program description checked; not an availability guarantee"
+      "type": "Protection for lenders",
+      "description": "CMHC helps protect lenders against certain losses. Some qualifying buildings can get larger loans and up to 50 years to repay them.",
+      "source": "Lenders and insurance charges",
+      "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/multi-unit-insurance/mliselect",
+      "status": "Program listed; ask an approved lender",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "mlg",
       "title": "Ministerial Loan Guarantees",
-      "type": "Guarantee",
-      "description": "Eligible on-reserve housing loans; contact Indigenous Services Canada.",
-      "source": "Government contingent commitment",
-      "url": "https://www.sac-isc.gc.ca/",
-      "status": "verification required",
-      "verifiedAt": null,
-      "eligibility": "Confirm with provider",
-      "application": "Contact provider through official website",
-      "risks": "Terms and obligations vary; review agreement"
+      "type": "Government promise to cover certain loan losses",
+      "description": "Helps eligible First Nations housing projects on reserve access loans.",
+      "source": "Government promise to pay if required",
+      "url": "https://www.sac-isc.gc.ca/eng/1100100010759/1533297595541",
+      "status": "Requests assessed throughout the year",
+      "verifiedAt": "2026-11-29",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official indexed source reviewed; direct browser access not independently confirmed."
     },
     {
       "id": "safer",
       "title": "BC Housing SAFER",
-      "type": "Public housing support",
-      "description": "Monthly rental assistance for eligible seniors aged 60 or over.",
+      "type": "Help paying rent",
+      "description": "Monthly help for qualifying renters aged 60 or older in BC.",
       "url": "https://www.bchousing.org/housing-assistance/rental-assistance-programs/SAFER",
       "status": "Application instructions published",
-      "verifiedAt": "2026-11-27",
-      "source": "Public resources",
-      "eligibility": "See program-specific criteria",
-      "application": "See official source",
-      "risks": "Eligibility and obligations vary"
+      "verifiedAt": "2026-11-29",
+      "source": "Government money",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "rap",
-      "title": "BC Housing rent assistance",
-      "type": "Public housing support",
-      "description": "Monthly assistance for eligible lower-income families and other eligible households through separate programs.",
-      "url": "https://www.bchousing.org/housing-assistance/rental-assistance-programs",
-      "status": "Application routes listed",
-      "verifiedAt": "2026-11-27",
-      "source": "Public resources",
-      "eligibility": "See program-specific criteria",
-      "application": "See official source",
-      "risks": "Eligibility and obligations vary"
+      "title": "BC Housing Rental Assistance Program (RAP)",
+      "type": "Help paying rent",
+      "description": "Monthly rent help for qualifying families with lower incomes in BC.",
+      "url": "https://www.bchousing.org/housing-assistance/rental-assistance-programs/RAP",
+      "status": "Application instructions published",
+      "verifiedAt": "2026-11-29",
+      "source": "Government money",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Visit the official website for instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
     },
     {
       "id": "seed",
       "title": "CMHC Seed Funding (historical example)",
-      "type": "Public housing support",
-      "description": "CMHC comparison table describes interest-free repayable loans and contributions for new construction preparation.",
-      "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/project-funding-and-mortgage-financing/funding-programs/cmhc-housing-solutions-comparison-table-en.pdf?rev=22f312a5-3e77-47cc-9ab3-52e25d126102",
-      "status": "Historical published terms; no current intake confirmed",
-      "verifiedAt": "2026-11-27",
-      "source": "Public resources",
-      "eligibility": "See program-specific criteria",
-      "application": "See official source",
-      "risks": "Eligibility and obligations vary"
+      "type": "Past example of help planning homes",
+      "description": "CMHC previously described loans without interest and money to help prepare new housing projects. Do not assume applications are open.",
+      "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/project-funding-and-mortgage-financing/funding-programs/cmhc-housing-solutions-comparison-table-en.pdf?rev=64bb4565-c6af-4e61-8de7-115ac8d3cde4",
+      "status": "Historical reference; current applications not confirmed",
+      "verifiedAt": "2026-11-29",
+      "source": "Government money",
+      "eligibility": "Check who can apply on the official website.",
+      "application": "Read as a historical example, not application instructions.",
+      "risks": "Check the rules, costs and whether you must pay money back.",
+      "verificationScope": "Official PDF text retrieved; visual PDF check failed. Not evidence of current availability."
     }
   ]
 }
