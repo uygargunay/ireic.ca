@@ -131,10 +131,10 @@
       "canadianExamples": [
         {
           "title": "New Market Funds — rental housing",
-          "description": "New Market Funds is a Canadian investment organization. Its rental housing funds bring money from investors into housing projects.",
+          "description": "New Market Funds lists private foundations, credit unions and other investors in its affordable rental housing funds. These organizations bring money into housing alongside public partners.",
           "url": "https://newmarketfunds.ca/new-market-funds-rental-housing-funds/",
-          "kind": "Investment example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "kind": "Real Canadian investment example",
+          "sourceStatus": "Official source reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -170,11 +170,11 @@
       "translationStatus": "English draft; French pending",
       "canadianExamples": [
         {
-          "title": "McConnell Foundation",
-          "description": "The Canadian McConnell Foundation uses its resources to support community work. Giving money without asking to earn it back is philanthropy; its investments are a separate activity.",
-          "url": "https://www.mcconnellfoundation.ca/how-we-invest/our-portfolio/",
-          "kind": "Organization example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "title": "McConnell Foundation — Mothers Matter Canada",
+          "description": "The foundation lists $300,000 in funding from 2026 to 2029 to help Mothers Matter Canada develop learning materials for young children. This is an example of charitable support for a community purpose.",
+          "url": "https://www.mcconnellfoundation.ca/apply/funding-database/",
+          "kind": "Real Canadian funding example",
+          "sourceStatus": "Official source reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -212,9 +212,9 @@
         {
           "title": "Boardwalk REIT",
           "description": "People can buy units in Boardwalk, a Canadian rental housing business, hoping to earn money from its properties. The value of their investment can rise or fall.",
-          "url": "https://www.bwalk.com/en-ca/investors",
+          "url": "https://www.bwalk.com/en-ca/investors/financials",
           "kind": "Investment example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "sourceStatus": "Official investor reporting reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -253,11 +253,11 @@
       "translationStatus": "English draft; French pending",
       "canadianExamples": [
         {
-          "title": "New Market Funds",
-          "description": "New Market Funds invests in community housing. Investors can seek earnings while supporting affordable homes. Earnings are not promised.",
-          "url": "https://newmarketfunds.ca/new-market-funds-rental-housing-funds/",
-          "kind": "Investment example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "title": "Madrona Housing — Victoria, BC",
+          "description": "New Market Funds invested in Madrona Housing, a 49-home affordable rental project in Victoria. Its housing funds aim to earn competitive financial returns while helping communities keep homes affordable.",
+          "url": "https://newmarketfunds.ca/fund-i-portfolio/",
+          "kind": "Real housing investment",
+          "sourceStatus": "Official source reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -340,11 +340,11 @@
       "translationStatus": "English draft; French pending",
       "canadianExamples": [
         {
-          "title": "Build Canada Homes",
-          "description": "Build Canada Homes can provide contributions toward housing proposals. A contribution may not need to be repaid if the agreed rules are met. The actual agreement decides.",
-          "url": "https://www.bch-mc.ca/portal",
-          "kind": "Public program example",
-          "sourceStatus": "Official indexed source reviewed; direct browser access not independently confirmed.",
+          "title": "McConnell Foundation — community funding",
+          "description": "McConnell's funding database lists $300,000 for Mothers Matter Canada to develop and test learning materials for young children. Money given to support work like this is an example of a grant. The foundation's new application portal is currently closed.",
+          "url": "https://www.mcconnellfoundation.ca/apply/funding-database/",
+          "kind": "Real Canadian funding example",
+          "sourceStatus": "Official source reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -433,9 +433,9 @@
         {
           "title": "CMHC Apartment Construction Loan Program",
           "description": "A housing builder can apply to borrow money to build apartments. The money is a debt because it must be paid back.",
-          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program/standard-rental-housing",
           "kind": "Public program example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "sourceStatus": "Official program information reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -478,9 +478,9 @@
         {
           "title": "CMHC Apartment Construction Loan Program",
           "description": "This program offers lower-cost loans for rental construction. Interest is the extra cost of borrowing; a lower rate can leave more money for other housing costs.",
-          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program/standard-rental-housing",
           "kind": "Public program example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "sourceStatus": "Official program information reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -523,9 +523,9 @@
         {
           "title": "Boardwalk REIT",
           "description": "When someone buys units in Boardwalk, they buy a share of an investment trust that owns rental properties. They do not own an individual apartment.",
-          "url": "https://www.bwalk.com/en-ca/investors",
+          "url": "https://www.bwalk.com/en-ca/investors/financials",
           "kind": "Investment example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "sourceStatus": "Official investor reporting reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -567,11 +567,11 @@
       "translationStatus": "English draft; French pending",
       "canadianExamples": [
         {
-          "title": "CMHC Seed Funding — historical example",
-          "description": "CMHC previously offered loans without interest to help prepare housing projects. The original borrowed money still had to be returned under the loan rules. Do not assume applications are open today.",
-          "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/project-funding-and-mortgage-financing/funding-programs/cmhc-housing-solutions-comparison-table-en.pdf?rev=64bb4565-c6af-4e61-8de7-115ac8d3cde4",
+          "title": "CMHC Seed Funding — closed program",
+          "description": "CMHC used to offer loans with no interest to help groups plan affordable housing. The borrowed money still had to be returned. CMHC has now closed this program to new applications.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/seed-funding",
           "kind": "Historical program example",
-          "sourceStatus": "Official PDF text retrieved; visual PDF check failed. Not evidence of current availability.",
+          "sourceStatus": "Official source reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -661,9 +661,9 @@
         {
           "title": "CMHC Apartment Construction Loan Program",
           "description": "The program offers a long repayment period for qualifying apartment projects. More time to repay can help a building start earning rent before the money must all be returned.",
-          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program/standard-rental-housing",
           "kind": "Public program example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "sourceStatus": "Official program information reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -706,9 +706,9 @@
         {
           "title": "CMHC Apartment Construction Loan Program",
           "description": "Government-supported lower-cost borrowing can make building rental homes less expensive than some ordinary loans. The savings depend on the agreed terms.",
-          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program/standard-rental-housing",
           "kind": "Public program example",
-          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "sourceStatus": "Official program information reviewed",
           "verifiedAt": "2026-11-29"
         }
       ],
@@ -1633,13 +1633,13 @@
       "type": "Gifts and investments",
       "description": "A charity that gives money and also invests to help people and nature.",
       "source": "Money owned by the foundation",
-      "url": "https://www.mcconnellfoundation.ca/how-we-invest/our-portfolio/",
-      "status": "Investment examples; not an application page",
+      "url": "https://www.mcconnellfoundation.ca/what-we-fund/",
+      "status": "New grant applications paused; check for updates in early 2027",
       "verifiedAt": "2026-11-29",
       "eligibility": "Check who can apply on the official website.",
-      "application": "For funding applications, use the Apply menu on the foundation website.",
+      "application": "Check the foundation's official application updates.",
       "risks": "Check the rules, costs and whether you must pay money back.",
-      "verificationScope": "Official page retrieved and subject confirmed; funding availability may change."
+      "verificationScope": "Official funding page reviewed."
     },
     {
       "id": "boardwalk",
@@ -1743,15 +1743,15 @@
       "id": "seed",
       "title": "CMHC Seed Funding (historical example)",
       "type": "Past example of help planning homes",
-      "description": "CMHC previously described loans without interest and money to help prepare new housing projects. Do not assume applications are open.",
-      "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/project-funding-and-mortgage-financing/funding-programs/cmhc-housing-solutions-comparison-table-en.pdf?rev=64bb4565-c6af-4e61-8de7-115ac8d3cde4",
-      "status": "Historical reference; current applications not confirmed",
+      "description": "CMHC previously provided loans without interest and money for early housing planning. The program is closed.",
+      "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/seed-funding",
+      "status": "Closed to new applications",
       "verifiedAt": "2026-11-29",
       "source": "Government money",
       "eligibility": "Check who can apply on the official website.",
-      "application": "Read as a historical example, not application instructions.",
+      "application": "Historical example only. No new applications.",
       "risks": "Check the rules, costs and whether you must pay money back.",
-      "verificationScope": "Official PDF text retrieved; visual PDF check failed. Not evidence of current availability."
+      "verificationScope": "Official program page reviewed; program explicitly closed."
     }
   ]
 }
