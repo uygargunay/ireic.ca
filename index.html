@@ -174,11 +174,24 @@
 .reading{max-width:850px;padding:52px 24px 72px;margin:auto}.reading h2{font:700 clamp(24px,3vw,31px)/1.35 'Libre Baskerville',serif;color:var(--teal-dark);margin:42px 0 20px;scroll-margin-top:24px}.reading h2:first-child{margin-top:0}.reading h3{font-size:21px;color:var(--teal);margin:28px 0 14px}.reading p,.reading li{font-size:18px;line-height:1.85;color:#414944}.reading p{margin:0 0 18px}.reading ul{padding-left:25px;margin:18px 0 26px}.reading li{padding-left:6px;margin:8px 0}.reading a{color:var(--teal);text-underline-offset:3px}.reading .callout{border-left:3px solid var(--gold);padding:18px 22px;background:var(--warm-white);font-weight:600;margin:24px 0}.apply-box{padding:32px;background:var(--warm-white);border-top:3px solid var(--gold);margin-top:42px}.apply-box .btn-primary{display:inline-block;color:var(--teal-dark);margin-top:8px;line-height:1.5}.role-footer{color:#d4e0db;justify-content:center;gap:24px;flex-wrap:wrap;line-height:1.7}.role-footer a{color:#d4e0db}.lang-switch a[aria-current=true]{background:var(--teal);color:white}.lang-switch{display:flex;gap:10px}.lang-switch a{padding:9px 14px;border:1px solid var(--teal);color:var(--teal);text-decoration:none}.listing-intro{max-width:720px;font-size:18px;line-height:1.8;color:var(--mid)}[hidden]{display:none!important}
 @media(max-width:600px){.job-grid{grid-template-columns:1fr}.job-card{padding:26px}.page-hero{padding:42px 24px}.role-nav{padding:18px 24px}.role-nav .nav-wordmark .top{font-size:12px}.role-nav .nav-wordmark .sub{font-size:8px}body>nav:not(.role-nav){flex-wrap:wrap;gap:14px;padding:12px 18px}body>nav:not(.role-nav) .nav-actions{gap:10px}body>nav:not(.role-nav) .btn-outline,body>nav:not(.role-nav) .nav-cta{padding:10px;font-size:10px}.hero{padding-top:190px}.reading{padding-top:34px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Keep the entire navigation reachable on phones, tablets and narrow desktops. */
+.site-menu-toggle{display:none;border:1px solid var(--teal);background:transparent;color:var(--teal);padding:10px 14px;min-height:44px;font:700 14px 'Karla',sans-serif;border-radius:4px;cursor:pointer}
+@media(max-width:1100px){
+body>nav.site-nav{position:sticky;top:0;flex-wrap:wrap;gap:12px;padding:12px 18px;max-height:90vh;overflow-y:auto}
+.site-nav .nav-logo{flex:1;min-width:0;gap:10px}.site-nav .nav-wordmark .top{font-size:12px}.site-nav .nav-wordmark .sub{font-size:9px;letter-spacing:1px}
+.site-nav .site-menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex-shrink:0}
+.site-nav .nav-links,.site-nav .nav-actions{display:none;flex-basis:100%;width:100%}
+.site-nav.menu-open .nav-links,.site-nav.menu-open .nav-actions,.site-nav:not(.menu-enhanced) .nav-links,.site-nav:not(.menu-enhanced) .nav-actions{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.site-nav:not(.menu-enhanced) .site-menu-toggle{display:none}
+.site-nav .nav-links a,.site-nav .nav-actions a{display:block;padding:12px;min-height:44px;font-size:15px;line-height:1.4;text-align:left;white-space:normal}
+.site-nav .nav-actions{padding-top:6px;border-top:1px solid #d6ded5}.hero{padding-top:70px;min-height:85vh}section[id]{scroll-margin-top:92px}
+}
 </style>
 </head>
 <body>
 
-<nav>
+<nav class="site-nav" aria-label="Main navigation">
   <a href="#" class="nav-logo">
     <svg class="logo-mark" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
       <rect width="800" height="800" fill="#1e6359"/>
@@ -195,13 +208,14 @@
       <span class="sub">Real Estate Infrastructure</span>
     </div>
   </a>
-  <ul class="nav-links">
+  <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation-links site-navigation-actions">☰ Menu</button>
+  <ul class="nav-links" id="site-navigation-links">
     <li><a href="#about">About</a></li>
     <li><a href="#products">Products</a></li>
     <li><a href="glossary.html">Glossary</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-<div class="nav-actions">
+<div class="nav-actions" id="site-navigation-actions">
     <a href="work-with-irei.html" class="btn-outline">Work With IREI</a>
     <a href="#contact" class="nav-cta">Get in Touch</a>
   </div>
@@ -388,5 +402,8 @@
   </div>
 </footer>
 
+<script>
+(function(){const nav=document.querySelector('.site-nav'),button=nav.querySelector('.site-menu-toggle');function setOpen(open){nav.classList.toggle('menu-open',open);button.setAttribute('aria-expanded',String(open));button.textContent=open?'✕ Close menu':'☰ Menu'}nav.classList.add('menu-enhanced');setOpen(false);button.addEventListener('click',()=>setOpen(!nav.classList.contains('menu-open')));nav.querySelectorAll('.nav-links a,.nav-actions a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('menu-open')){setOpen(false);button.focus()}});window.matchMedia('(max-width:1100px)').addEventListener('change',()=>setOpen(false))})();
+</script>
 </body>
 </html>
