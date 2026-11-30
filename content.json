@@ -41,7 +41,18 @@
         "debt",
         "equity-investment"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "BC Housing — planning and paying for repairs",
+          "description": "BC Housing helps housing groups plan large repairs, such as replacing a roof. The money and building materials needed to do that work are examples of capital.",
+          "url": "https://www.bchousing.org/projects-partners/asset-management-redevelopment/capital-planning-repairs",
+          "kind": "Real housing practice",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "coins"
     },
     {
       "id": "public-capital",
@@ -73,7 +84,18 @@
         "grant",
         "subsidy"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Public land in Burnaby",
+          "description": "Burnaby has used long leases of public land for affordable housing. The city can keep the land while another group uses it to provide homes.",
+          "url": "https://hart.ubc.ca/our-publications/bcplm-case-study-report/",
+          "kind": "Real housing practice",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "playground"
     },
     {
       "id": "private-capital",
@@ -105,7 +127,18 @@
         "impact-investing",
         "debt"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "New Market Funds — rental housing",
+          "description": "New Market Funds is a Canadian investment organization. Its rental housing funds bring money from investors into housing projects.",
+          "url": "https://newmarketfunds.ca/new-market-funds-rental-housing-funds/",
+          "kind": "Investment example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "coins"
     },
     {
       "id": "philanthropy",
@@ -134,7 +167,18 @@
         "impact-investing",
         "grant"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "McConnell Foundation",
+          "description": "The Canadian McConnell Foundation uses its resources to support community work. Giving money without asking to earn it back is philanthropy; its investments are a separate activity.",
+          "url": "https://www.mcconnellfoundation.ca/how-we-invest/our-portfolio/",
+          "kind": "Organization example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "gift"
     },
     {
       "id": "traditional-investing",
@@ -163,7 +207,18 @@
         "impact-investing",
         "equity-investment"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Boardwalk REIT",
+          "description": "People can buy units in Boardwalk, a Canadian rental housing business, hoping to earn money from its properties. The value of their investment can rise or fall.",
+          "url": "https://www.bwalk.com/en-ca/investors",
+          "kind": "Investment example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "shop"
     },
     {
       "id": "impact-investing",
@@ -195,7 +250,18 @@
         "traditional-investing",
         "social-finance"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "New Market Funds",
+          "description": "New Market Funds invests in community housing. Investors can seek earnings while supporting affordable homes. Earnings are not promised.",
+          "url": "https://newmarketfunds.ca/new-market-funds-rental-housing-funds/",
+          "kind": "Investment example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "heart-house"
     },
     {
       "id": "social-finance",
@@ -224,7 +290,18 @@
         "impact-investing",
         "blended-finance"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Canada's Social Finance Fund",
+          "description": "The federal government set up a $755 million initiative to help organizations that improve communities obtain money they generally must pay back.",
+          "url": "https://www.canada.ca/en/employment-social-development/programs/social-innovation-social-finance/social-finance-fund.html",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "hands"
     },
     {
       "id": "grant",
@@ -260,7 +337,18 @@
         "subsidy",
         "forgivable-loan"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Build Canada Homes",
+          "description": "Build Canada Homes can provide contributions toward housing proposals. A contribution may not need to be repaid if the agreed rules are met. The actual agreement decides.",
+          "url": "https://www.bch-mc.ca/portal",
+          "kind": "Public program example",
+          "sourceStatus": "Official indexed source reviewed; direct browser access not independently confirmed.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "gift"
     },
     {
       "id": "subsidy",
@@ -295,7 +383,18 @@
         "public-capital",
         "grant"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "BC Housing Rental Assistance Program",
+          "description": "BC Housing helps qualifying families with lower incomes pay their rent. The amount depends on the family's situation and program rules.",
+          "url": "https://www.bchousing.org/housing-assistance/rental-assistance-programs/RAP",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "icecream"
     },
     {
       "id": "debt",
@@ -329,7 +428,18 @@
         "interest",
         "interest-free-loan"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC Apartment Construction Loan Program",
+          "description": "A housing builder can apply to borrow money to build apartments. The money is a debt because it must be paid back.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "sandwich"
     },
     {
       "id": "interest",
@@ -363,7 +473,18 @@
         "debt",
         "concessionary-capital"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC Apartment Construction Loan Program",
+          "description": "This program offers lower-cost loans for rental construction. Interest is the extra cost of borrowing; a lower rate can leave more money for other housing costs.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "coins"
     },
     {
       "id": "equity-investment",
@@ -397,7 +518,18 @@
         "impact-investing",
         "debt"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Boardwalk REIT",
+          "description": "When someone buys units in Boardwalk, they buy a share of an investment trust that owns rental properties. They do not own an individual apartment.",
+          "url": "https://www.bwalk.com/en-ca/investors",
+          "kind": "Investment example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "shop"
     },
     {
       "id": "interest-free-loan",
@@ -432,7 +564,18 @@
         "interest",
         "forgivable-loan"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC Seed Funding — historical example",
+          "description": "CMHC previously offered loans without interest to help prepare housing projects. The original borrowed money still had to be returned under the loan rules. Do not assume applications are open today.",
+          "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/project-funding-and-mortgage-financing/funding-programs/cmhc-housing-solutions-comparison-table-en.pdf?rev=64bb4565-c6af-4e61-8de7-115ac8d3cde4",
+          "kind": "Historical program example",
+          "sourceStatus": "Official PDF text retrieved; visual PDF check failed. Not evidence of current availability.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "bike"
     },
     {
       "id": "forgivable-loan",
@@ -465,7 +608,18 @@
         "grant",
         "interest-free-loan"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC Co-op Housing Development Program",
+          "description": "Some of the money offered to qualifying housing co-ops can be kept if they meet the program's rules. Other borrowed money must be repaid.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/co-op-housing-development-program",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "school"
     },
     {
       "id": "patient-capital",
@@ -502,7 +656,18 @@
         "interest",
         "concessionary-capital"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC Apartment Construction Loan Program",
+          "description": "The program offers a long repayment period for qualifying apartment projects. More time to repay can help a building start earning rent before the money must all be returned.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "tree"
     },
     {
       "id": "concessionary-capital",
@@ -536,7 +701,18 @@
         "impact-investing",
         "patient-capital"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC Apartment Construction Loan Program",
+          "description": "Government-supported lower-cost borrowing can make building rental homes less expensive than some ordinary loans. The savings depend on the agreed terms.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/apartment-construction-loan-program",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "coins"
     },
     {
       "id": "blended-finance",
@@ -573,7 +749,18 @@
         "debt",
         "catalytic-capital"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Canada's Social Finance Fund",
+          "description": "Public money helps attract other investors to support organizations that improve communities. Different sources of money can work together rather than relying on government alone.",
+          "url": "https://www.canada.ca/en/employment-social-development/programs/social-innovation-social-finance/social-finance-fund.html",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "potluck"
     },
     {
       "id": "catalytic-capital",
@@ -611,7 +798,18 @@
         "guarantee",
         "mortgage-insurance"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Canada's Social Finance Fund",
+          "description": "Government money is intended to encourage other investors to put money into social-purpose organizations too. This is one way public money can help unlock more money.",
+          "url": "https://www.canada.ca/en/employment-social-development/programs/social-innovation-social-finance/social-finance-fund.html",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "blocks"
     },
     {
       "id": "guarantee",
@@ -646,7 +844,18 @@
         "catalytic-capital",
         "mortgage-insurance"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Ministerial Loan Guarantees",
+          "description": "The federal government can promise to cover certain loan losses for eligible First Nations housing projects on reserve. That promise helps lenders offer loans.",
+          "url": "https://www.sac-isc.gc.ca/eng/1100100010759/1533297595541",
+          "kind": "Public program example",
+          "sourceStatus": "Official indexed source reviewed; direct browser access not independently confirmed.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "bike"
     },
     {
       "id": "mortgage-insurance",
@@ -681,7 +890,18 @@
         "catalytic-capital",
         "guarantee"
       ],
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC MLI Select",
+          "description": "CMHC offers protection against certain losses to lenders who provide loans for qualifying rental buildings. The housing group still has to repay its loan.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/multi-unit-insurance/mliselect",
+          "kind": "Public program example",
+          "sourceStatus": "Official page retrieved and subject confirmed; funding availability may change.",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "umbrella"
     },
     {
       "id": "affordable-housing",
@@ -704,7 +924,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Statistics Canada — housing affordability",
+          "description": "Canada uses a guide of less than 30% of household income before taxes for housing costs. For a family earning $3,000 a month, that means less than $900. The numbers here are an example, not an application rule.",
+          "url": "https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=1463381",
+          "kind": "Canadian definition and simple calculation",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "house-coins"
     },
     {
       "id": "community-housing",
@@ -729,7 +960,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Vancouver — Sawmill affordable rental housing",
+          "description": "M'Akola Housing Society operates affordable rental homes at Sawmill in Vancouver. The city's listing describes homes for Indigenous people, families and seniors with different rent levels.",
+          "url": "https://vancouver.ca/people-programs/finding-rental-housing.aspx",
+          "kind": "Real housing project",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "heart-house"
     },
     {
       "id": "market-housing",
@@ -752,7 +994,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC — Rental Market Survey",
+          "description": "CMHC asks apartment owners and managers about rents in private rental buildings across Canada. These answers help people see what homes cost in the rental market.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/surveys/methods/methodology-rental-market-survey",
+          "kind": "Real Canadian survey",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "market"
     },
     {
       "id": "mortgage",
@@ -779,7 +1032,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Financial Consumer Agency of Canada — home loans",
+          "description": "Canada's consumer finance agency explains that when a homeowner breaks the mortgage rules, the bank may eventually sell the home to recover the money owed. It also explains how to ask for help before that happens.",
+          "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/financial-difficulties.html",
+          "kind": "Canadian consumer guidance",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "house-key"
     },
     {
       "id": "housing-portfolio",
@@ -804,7 +1068,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Toronto Community Housing",
+          "description": "Toronto Community Housing looks after homes across Toronto, not just one building. Its annual report describes work across its collection of properties.",
+          "url": "https://torontohousing.ca/transparency/reporting/annual-reports",
+          "kind": "Real housing organization",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "buildings"
     },
     {
       "id": "asset-management",
@@ -827,7 +1102,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "BC Housing — planning repairs",
+          "description": "BC Housing checks the condition of buildings and helps housing groups plan repairs. A roof that needs replacing can be identified and budgeted for before it fails.",
+          "url": "https://www.bchousing.org/projects-partners/asset-management-redevelopment/capital-planning-repairs",
+          "kind": "Real housing practice",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "tools"
     },
     {
       "id": "governance",
@@ -854,7 +1140,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "BC Housing — Board of Commissioners",
+          "description": "BC Housing has a board that oversees its direction and work. The board helps make sure the organization follows its public purpose and the government's instructions.",
+          "url": "https://www.bchousing.org/about/governance",
+          "kind": "Real governance structure",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "rules"
     },
     {
       "id": "accountability",
@@ -881,7 +1178,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Toronto Community Housing — reporting to the city",
+          "description": "Toronto Community Housing's board must report to the City of Toronto using plans, annual reports and financial statements. The city can see how the organization is doing.",
+          "url": "https://torontohousing.ca/board-and-governance/board-directors",
+          "kind": "Real governance practice",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "receipt"
     },
     {
       "id": "board-of-directors",
@@ -906,7 +1214,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Toronto Community Housing — its board",
+          "description": "Toronto Community Housing has a board that oversees management and checks progress against its plan. Its membership includes tenant representatives.",
+          "url": "https://torontohousing.ca/board-and-governance/board-directors",
+          "kind": "Real governance structure",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "meeting"
     },
     {
       "id": "mission-lock",
@@ -931,7 +1250,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Vancouver Community Land Trust — protecting affordability",
+          "description": "Long leases with affordability rules can help keep land and homes serving community needs. This is one way to protect a purpose over time, not a claim that every land trust has the same legal mission lock.",
+          "url": "https://hart.ubc.ca/our-publications/bcplm-case-study-report/",
+          "kind": "Real affordability protection",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "lock-house"
     },
     {
       "id": "transparency",
@@ -956,7 +1286,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "BC Housing — public reports",
+          "description": "BC Housing publishes financial reports and other public documents. People can read about how the organization uses money without needing access to tenants' private information.",
+          "url": "https://www.bchousing.org/about/corporate-reports-plans",
+          "kind": "Real public reporting",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "report"
     },
     {
       "id": "default",
@@ -981,7 +1322,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Financial Consumer Agency of Canada — missed mortgage payments",
+          "description": "The agency explains what can happen when a homeowner misses a required payment or breaks other loan rules. It encourages people to contact their bank early if they cannot pay.",
+          "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/financial-difficulties.html",
+          "kind": "Canadian consumer guidance",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "calendar"
     },
     {
       "id": "data",
@@ -1006,7 +1358,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC — rental information",
+          "description": "CMHC asks landlords about rents, empty apartments and people moving in or out. These facts help Canadians understand the rental housing market.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/surveys/methods/methodology-rental-market-survey",
+          "kind": "Real Canadian survey",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "apples"
     },
     {
       "id": "data-quality",
@@ -1031,7 +1394,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC — checking rental numbers",
+          "description": "CMHC grades the reliability of its survey results. It can withhold numbers that are too uncertain instead of presenting them as dependable facts.",
+          "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/surveys/methods/methodology-rental-market-survey",
+          "kind": "Real data practice",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "checklist"
     },
     {
       "id": "data-standard",
@@ -1058,7 +1432,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "CMHC and Statistics Canada — housing standards",
+          "description": "Statistics Canada uses shared definitions for whether a home is affordable, needs major repairs or has enough bedrooms. This helps compare housing information across Canada.",
+          "url": "https://www23.statcan.gc.ca/imdb/p3Var.pl?Function=DEC&Id=1463381",
+          "kind": "Real Canadian data standard",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "dates"
     },
     {
       "id": "data-privacy",
@@ -1083,7 +1468,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Office of the Privacy Commissioner of Canada — rental housing",
+          "description": "Canada's privacy office explains that landlords should collect only information they need, protect it and explain why they use it. Provincial privacy rules can also apply.",
+          "url": "https://www.priv.gc.ca/en/privacy-topics/landlords-and-tenants/privacy-in-the-landlord-and-tenant-relationship",
+          "kind": "Canadian privacy guidance",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "lock-file"
     },
     {
       "id": "artificial-intelligence",
@@ -1110,7 +1506,18 @@
       ],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "GCtranslate — government translation tool",
+          "description": "Canada's Translation Bureau uses AI to help translate routine government texts between English and French. Human translators still handle complex work and assess quality.",
+          "url": "https://www.canada.ca/en/translation-bureau/artificial-intelligence.html",
+          "kind": "Real Canadian AI tool",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "robot"
     },
     {
       "id": "interoperability",
@@ -1135,7 +1542,18 @@
       "aliases": [],
       "status": "draft",
       "locale": "en",
-      "translationStatus": "English draft; French pending"
+      "translationStatus": "English draft; French pending",
+      "canadianExamples": [
+        {
+          "title": "Competition Bureau Canada — sharing information between apps",
+          "description": "The Competition Bureau explains how apps can share information using agreed formats, such as a fitness app reading data from a tracker. Housing systems can use the same idea to share rent and repair records without retyping them.",
+          "url": "https://competition-bureau.canada.ca/en/how-we-foster-competition/education-and-outreach/publications/your-data-your-control",
+          "kind": "Canadian guidance and housing application",
+          "sourceStatus": "Source reviewed",
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "illustration": "computers"
     }
   ],
   "instruments": [
