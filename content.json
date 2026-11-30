@@ -935,7 +935,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "house-coins"
+      "illustration": "house-coins",
+      "image": "assets/story-house-coins.svg",
+      "alt": "Grandmother and child illustrating Affordable Housing."
     },
     {
       "id": "community-housing",
@@ -971,7 +973,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "heart-house"
+      "illustration": "heart-house",
+      "image": "assets/story-heart-house.svg",
+      "alt": "Grandmother and child illustrating Community Housing."
     },
     {
       "id": "market-housing",
@@ -1005,7 +1009,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "market"
+      "illustration": "market",
+      "image": "assets/story-market.svg",
+      "alt": "Grandmother and child illustrating Market Housing."
     },
     {
       "id": "mortgage",
@@ -1043,7 +1049,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "house-key"
+      "illustration": "house-key",
+      "image": "assets/story-house-key.svg",
+      "alt": "Grandmother and child illustrating Mortgage."
     },
     {
       "id": "housing-portfolio",
@@ -1079,7 +1087,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "buildings"
+      "illustration": "buildings",
+      "image": "assets/story-buildings.svg",
+      "alt": "Grandmother and child illustrating Housing Portfolio."
     },
     {
       "id": "asset-management",
@@ -1113,7 +1123,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "tools"
+      "illustration": "tools",
+      "image": "assets/story-tools.svg",
+      "alt": "Grandmother and child illustrating Asset Management."
     },
     {
       "id": "governance",
@@ -1151,7 +1163,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "rules"
+      "illustration": "rules",
+      "image": "assets/story-rules.svg",
+      "alt": "Grandmother and child illustrating Governance."
     },
     {
       "id": "accountability",
@@ -1189,7 +1203,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "receipt"
+      "illustration": "receipt",
+      "image": "assets/story-receipt.svg",
+      "alt": "Grandmother and child illustrating Accountability."
     },
     {
       "id": "board-of-directors",
@@ -1225,7 +1241,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "meeting"
+      "illustration": "meeting",
+      "image": "assets/story-meeting.svg",
+      "alt": "Grandmother and child illustrating Board of Directors."
     },
     {
       "id": "mission-lock",
@@ -1261,7 +1279,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "lock-house"
+      "illustration": "lock-house",
+      "image": "assets/story-lock-house.svg",
+      "alt": "Grandmother and child illustrating Mission Lock."
     },
     {
       "id": "transparency",
@@ -1297,7 +1317,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "report"
+      "illustration": "report",
+      "image": "assets/story-report.svg",
+      "alt": "Grandmother and child illustrating Transparency."
     },
     {
       "id": "default",
@@ -1333,7 +1355,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "calendar"
+      "illustration": "calendar",
+      "image": "assets/story-calendar.svg",
+      "alt": "Grandmother and child illustrating Default."
     },
     {
       "id": "data",
@@ -1369,7 +1393,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "apples"
+      "illustration": "apples",
+      "image": "assets/story-apples.svg",
+      "alt": "Grandmother and child illustrating Data."
     },
     {
       "id": "data-quality",
@@ -1405,7 +1431,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "checklist"
+      "illustration": "checklist",
+      "image": "assets/story-checklist.svg",
+      "alt": "Grandmother and child illustrating Data Quality."
     },
     {
       "id": "data-standard",
@@ -1443,7 +1471,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "dates"
+      "illustration": "dates",
+      "image": "assets/story-dates.svg",
+      "alt": "Grandmother and child illustrating Data Standard."
     },
     {
       "id": "data-privacy",
@@ -1479,7 +1509,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "lock-file"
+      "illustration": "lock-file",
+      "image": "assets/story-lock-file.svg",
+      "alt": "Grandmother and child illustrating Data Privacy."
     },
     {
       "id": "artificial-intelligence",
@@ -1517,7 +1549,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "robot"
+      "illustration": "robot",
+      "image": "assets/story-robot.svg",
+      "alt": "Grandmother and child illustrating Artificial Intelligence (AI)."
     },
     {
       "id": "interoperability",
@@ -1553,7 +1587,9 @@
           "verifiedAt": "2026-11-29"
         }
       ],
-      "illustration": "computers"
+      "illustration": "computers",
+      "image": "assets/story-computers.svg",
+      "alt": "Grandmother and child illustrating Interoperability."
     }
   ],
   "instruments": [
