@@ -25,8 +25,8 @@
         "aclp"
       ],
       "related": [
-        "Private Capital",
         "Public Capital",
+        "Private Capital",
         "Debt",
         "Equity Investment"
       ],
@@ -122,8 +122,8 @@
         "mcconnell"
       ],
       "related": [
-        "Grant",
-        "Impact Investing"
+        "Impact Investing",
+        "Grant"
       ],
       "aliases": [],
       "image": "assets/philanthropy.svg",
@@ -181,8 +181,8 @@
         "sff"
       ],
       "related": [
-        "Traditional Investing",
         "Philanthropy",
+        "Traditional Investing",
         "Social Finance"
       ],
       "aliases": [],
@@ -246,9 +246,9 @@
         "bch"
       ],
       "related": [
+        "Public Capital",
         "Subsidy",
-        "Forgivable Loan",
-        "Public Capital"
+        "Forgivable Loan"
       ],
       "aliases": [],
       "image": "assets/grant.svg",
@@ -283,8 +283,8 @@
         "rap"
       ],
       "related": [
-        "Grant",
-        "Public Capital"
+        "Public Capital",
+        "Grant"
       ],
       "aliases": [],
       "image": "assets/subsidy.svg",
@@ -385,8 +385,8 @@
         "boardwalk"
       ],
       "related": [
-        "Debt",
-        "Impact Investing"
+        "Impact Investing",
+        "Debt"
       ],
       "aliases": [],
       "image": "assets/equity-investment.svg",
@@ -488,8 +488,8 @@
         "sff"
       ],
       "related": [
-        "Interest",
         "Debt",
+        "Interest",
         "Concessionary Capital"
       ],
       "aliases": [],
@@ -524,8 +524,8 @@
         "vancity"
       ],
       "related": [
-        "Patient Capital",
-        "Impact Investing"
+        "Impact Investing",
+        "Patient Capital"
       ],
       "aliases": [],
       "image": "assets/concessionary-capital.svg",
@@ -559,9 +559,9 @@
         "bch"
       ],
       "related": [
-        "Catalytic Capital",
         "Grant",
-        "Debt"
+        "Debt",
+        "Catalytic Capital"
       ],
       "aliases": [],
       "image": "assets/blended-finance.svg",
@@ -632,9 +632,9 @@
         "mlg"
       ],
       "related": [
-        "Mortgage Insurance",
         "Debt",
-        "Catalytic Capital"
+        "Catalytic Capital",
+        "Mortgage Insurance"
       ],
       "aliases": [],
       "image": "assets/guarantee.svg",
@@ -667,9 +667,9 @@
         "mli"
       ],
       "related": [
-        "Guarantee",
         "Debt",
-        "Catalytic Capital"
+        "Catalytic Capital",
+        "Guarantee"
       ],
       "aliases": [],
       "image": "assets/mortgage-insurance.svg",
@@ -681,6 +681,460 @@
         "catalytic-capital",
         "guarantee"
       ],
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "affordable-housing",
+      "number": 21,
+      "category": "Housing",
+      "title": "Affordable Housing",
+      "meaning": "A home that costs little enough that you still have money for other things you need.",
+      "story": "You have $10. If dinner costs $9, you have only $1 for everything else.",
+      "housing": "A common Canadian guide is housing costs below 30% of household income before taxes. Different programs have different rules.",
+      "sections": {
+        "Learn a little more": "If a family earns $3,000 a month before taxes, 30% is $900. That is a guide, not a promise of eligibility."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "subsidy"
+      ],
+      "related": [
+        "Subsidy"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "community-housing",
+      "number": 22,
+      "category": "Housing",
+      "title": "Community Housing",
+      "meaning": "Homes provided to help meet community needs, rather than mainly to make profits for owners.",
+      "story": "Neighbours work together to make sure everyone has a place to sleep.",
+      "housing": "A non-profit group, housing co-op or public organization may provide rental homes for people who need them.",
+      "sections": {
+        "Learn a little more": "The money collected from rent helps pay for staff, repairs and bills."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "affordable-housing",
+        "subsidy"
+      ],
+      "related": [
+        "Affordable Housing",
+        "Subsidy"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "market-housing",
+      "number": 23,
+      "category": "Housing",
+      "title": "Market Housing",
+      "meaning": "Homes rented or sold at prices people are willing to pay in the market.",
+      "story": "Two lemonade stands charge different prices. Customers decide which to buy.",
+      "housing": "A private apartment owner may set rent based on similar homes, subject to rental laws.",
+      "sections": {
+        "Learn a little more": "Market housing is not automatically affordable to every family."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "affordable-housing"
+      ],
+      "related": [
+        "Affordable Housing"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "mortgage",
+      "number": 24,
+      "category": "Housing",
+      "title": "Mortgage",
+      "meaning": "Money borrowed using land or a building as protection for the lender.",
+      "story": "You borrow money for a bike and agree that the lender can take and sell it under the rules if you fail to pay.",
+      "housing": "A housing group borrows money to buy apartments and uses the building to back the loan.",
+      "sections": {
+        "Learn a little more": "If the group breaks the loan agreement, the lender may take legal steps to sell the property."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "debt",
+        "mortgage-insurance",
+        "default"
+      ],
+      "related": [
+        "Debt",
+        "Mortgage Insurance",
+        "Default"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "housing-portfolio",
+      "number": 25,
+      "category": "Housing",
+      "title": "Housing Portfolio",
+      "meaning": "A collection of homes or buildings managed together.",
+      "story": "One toy is one toy. A box of toys is a collection.",
+      "housing": "A housing group owns five apartment buildings and plans for all five together.",
+      "sections": {
+        "Learn a little more": "Looking at the whole collection helps the group plan repairs and spending."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "community-housing",
+        "asset-management"
+      ],
+      "related": [
+        "Community Housing",
+        "Asset Management"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "asset-management",
+      "number": 26,
+      "category": "Housing",
+      "title": "Asset Management",
+      "meaning": "Looking after things you own so they keep working and lasting.",
+      "story": "You clean and fix your bike instead of waiting for it to break.",
+      "housing": "A housing group plans roof repairs, elevator replacements and other building work.",
+      "sections": {
+        "Learn a little more": "Planning ahead helps avoid expensive surprises and keeps homes safe."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "housing-portfolio"
+      ],
+      "related": [
+        "Housing Portfolio"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "governance",
+      "number": 27,
+      "category": "Governance",
+      "title": "Governance",
+      "meaning": "The rules and people that help an organization make good decisions.",
+      "story": "A school club agrees who can spend its money and how decisions are made.",
+      "housing": "A housing group's board sets rules and checks that homes and money are managed responsibly.",
+      "sections": {
+        "Learn a little more": "Good governance means clear roles, honest decisions and checks on power."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "accountability",
+        "board-of-directors",
+        "mission-lock"
+      ],
+      "related": [
+        "Accountability",
+        "Board of Directors",
+        "Mission Lock"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "accountability",
+      "number": 28,
+      "category": "Governance",
+      "title": "Accountability",
+      "meaning": "Being responsible for what you do and explaining your decisions.",
+      "story": "Grandma gives you $20 for groceries and asks you to show the receipt.",
+      "housing": "A housing group explains how it spends public money and who its homes help.",
+      "sections": {
+        "Learn a little more": "People should be able to check whether promises were kept."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "governance",
+        "transparency",
+        "public-capital"
+      ],
+      "related": [
+        "Governance",
+        "Transparency",
+        "Public Capital"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "board-of-directors",
+      "number": 29,
+      "category": "Governance",
+      "title": "Board of Directors",
+      "meaning": "A group of people responsible for overseeing an organization.",
+      "story": "A school club has a committee that checks its plans and spending.",
+      "housing": "A housing organization's board checks finances, approves major decisions and oversees its leader.",
+      "sections": {
+        "Learn a little more": "The board helps protect the organization's purpose. Staff usually handle daily work."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "governance",
+        "accountability"
+      ],
+      "related": [
+        "Governance",
+        "Accountability"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "mission-lock",
+      "number": 30,
+      "category": "Governance",
+      "title": "Mission Lock",
+      "meaning": "Rules designed to protect an organization's purpose over time.",
+      "story": "A playground club makes rules so its money stays focused on helping children play.",
+      "housing": "A housing group sets rules to protect its affordable homes and community purpose.",
+      "sections": {
+        "Learn a little more": "The exact protection depends on the legal rules and agreements used."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "governance",
+        "community-housing"
+      ],
+      "related": [
+        "Governance",
+        "Community Housing"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "transparency",
+      "number": 31,
+      "category": "Governance",
+      "title": "Transparency",
+      "meaning": "Making important information easy for the right people to see and understand.",
+      "story": "Your club shows members how it spent their money.",
+      "housing": "A housing group shares clear reports with its board and funders.",
+      "sections": {
+        "Learn a little more": "Being open does not mean sharing everyone's private information."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "accountability",
+        "data-privacy"
+      ],
+      "related": [
+        "Accountability",
+        "Data Privacy"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "default",
+      "number": 32,
+      "category": "Governance",
+      "title": "Default",
+      "meaning": "Breaking an important promise or rule in a loan agreement.",
+      "story": "You promise to return borrowed money on Friday but miss the agreed payment.",
+      "housing": "A housing group misses a required loan payment.",
+      "sections": {
+        "Learn a little more": "Other broken loan rules can also count. What happens next depends on the agreement and law."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "debt",
+        "mortgage"
+      ],
+      "related": [
+        "Debt",
+        "Mortgage"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "data",
+      "number": 33,
+      "category": "Data & Technology",
+      "title": "Data",
+      "meaning": "Facts or information that help you understand something.",
+      "story": "You count how many apples you have and write the number down.",
+      "housing": "A housing group records rents, bills and the number of homes.",
+      "sections": {
+        "Learn a little more": "Good information helps people make better decisions."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "data-quality",
+        "data-standard"
+      ],
+      "related": [
+        "Data Quality",
+        "Data Standard"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "data-quality",
+      "number": 34,
+      "category": "Data & Technology",
+      "title": "Data Quality",
+      "meaning": "How correct, complete and useful information is.",
+      "story": "Your shopping list says you have five apples, but you only have two. Something needs fixing.",
+      "housing": "A housing group checks that its rent records match the money it received.",
+      "sections": {
+        "Learn a little more": "Wrong or missing information can lead to wrong decisions."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "data",
+        "data-standard"
+      ],
+      "related": [
+        "Data",
+        "Data Standard"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "data-standard",
+      "number": 35,
+      "category": "Data & Technology",
+      "title": "Data Standard",
+      "meaning": "A shared way to record information so different people can understand it.",
+      "story": "Everyone in class writes dates the same way so nobody gets confused.",
+      "housing": "Housing groups record rent and repair costs using agreed names and rules.",
+      "sections": {
+        "Learn a little more": "Shared rules make it easier to compare information without guessing."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "data",
+        "data-quality",
+        "interoperability"
+      ],
+      "related": [
+        "Data",
+        "Data Quality",
+        "Interoperability"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "data-privacy",
+      "number": 36,
+      "category": "Data & Technology",
+      "title": "Data Privacy",
+      "meaning": "Protecting personal information and deciding who may see it.",
+      "story": "Your friend's home address is not something you should share with everyone.",
+      "housing": "A housing group protects tenants' personal details and shares only information needed for a task.",
+      "sections": {
+        "Learn a little more": "People need clear rules about collecting, using, sharing and protecting personal information."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "data",
+        "transparency"
+      ],
+      "related": [
+        "Data",
+        "Transparency"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "artificial-intelligence",
+      "number": 37,
+      "category": "Data & Technology",
+      "title": "Artificial Intelligence (AI)",
+      "meaning": "Computer tools that can learn patterns and help with tasks.",
+      "story": "A computer helps you sort a messy pile of notes into groups.",
+      "housing": "AI can help a housing group read documents and find missing information.",
+      "sections": {
+        "Learn a little more": "AI can make mistakes. People must check important results."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "data",
+        "data-quality"
+      ],
+      "related": [
+        "Data",
+        "Data Quality"
+      ],
+      "aliases": [
+        "AI"
+      ],
+      "status": "draft",
+      "locale": "en",
+      "translationStatus": "English draft; French pending"
+    },
+    {
+      "id": "interoperability",
+      "number": 38,
+      "category": "Data & Technology",
+      "title": "Interoperability",
+      "meaning": "Different computer systems being able to share and use information.",
+      "story": "Two friends can read each other's notes because they use the same language.",
+      "housing": "A housing group's accounting information can be used by another reporting tool without typing it all again.",
+      "sections": {
+        "Learn a little more": "Shared formats and rules help systems work together. Permission and privacy still matter."
+      },
+      "instrumentIds": [],
+      "relatedIds": [
+        "data-standard",
+        "data-privacy"
+      ],
+      "related": [
+        "Data Standard",
+        "Data Privacy"
+      ],
+      "aliases": [],
+      "status": "draft",
+      "locale": "en",
       "translationStatus": "English draft; French pending"
     }
   ],
