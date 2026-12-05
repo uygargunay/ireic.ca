@@ -122,6 +122,8 @@
     #network { padding: clamp(48px, 7vw, 88px) 16px; text-align: center; scroll-margin-top: 90px; }
     #network h2 { margin-bottom: 24px; font: 700 clamp(28px, 3.5vw, 44px)/1.2 'Libre Baskerville', serif; color: var(--teal-dark); }
     .network-form { max-width: 540px; margin: 18px auto; display: grid; gap: 14px; text-align: left; font-family: 'Karla', sans-serif; }
+    .network-form[hidden] { display: none; }
+    #network-status:not(:empty) { margin: 16px auto; max-width: 540px; }
     .network-form .names { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
     .network-form input:not([type=checkbox]):not([hidden]) { display: block; width: 100%; margin-top: 4px; padding: 7px 10px; font: inherit; border: 1px solid #758781; border-radius: 3px; background: white; }
     .network-form .btn-submit { justify-self: start; }
@@ -340,7 +342,7 @@ body>nav.site-nav{position:sticky;top:0;flex-wrap:wrap;gap:12px;padding:12px 18p
 <section id="network" aria-labelledby="network-heading">
   <h2 id="network-heading">Join the IREI Network</h2>
   <p class="intro">Sign up for IREI updates, financial and investment education, podcast and event announcements, consultations, and opportunities to volunteer or collaborate.</p>
-  <form class="network-form" method="post" action="https://57ff68f8.sibforms.com/v2/serve/MUIFAFBNX3cWbMS3aZlucLQA_idorVq7in5PTB4d3c2J3DJLdvFLwDijhBMkeU73t-VGkgVV5k3bk_FrVHtXnlKUbBnf95QkrCRpkcD_6e-3ttNSo5aAi11OATb2ts3Xr1afzbxTvmMLf7gDro5igpYF03AOekcgsk3nBGeI7iI8xgea7Xku7DPxdZXLaMzGsgr4gVDjiNrq6XBVVw==">
+  <form hidden class="network-form" method="post" action="https://57ff68f8.sibforms.com/v2/serve/MUIFAFBNX3cWbMS3aZlucLQA_idorVq7in5PTB4d3c2J3DJLdvFLwDijhBMkeU73t-VGkgVV5k3bk_FrVHtXnlKUbBnf95QkrCRpkcD_6e-3ttNSo5aAi11OATb2ts3Xr1afzbxTvmMLf7gDro5igpYF03AOekcgsk3nBGeI7iI8xgea7Xku7DPxdZXLaMzGsgr4gVDjiNrq6XBVVw==">
     <div class="names">
       <label>First name (optional)<input type="text" name="FIRSTNAME" autocomplete="given-name"></label>
       <label>Last name (optional)<input type="text" name="LASTNAME" autocomplete="family-name"></label>
@@ -352,7 +354,9 @@ body>nav.site-nav{position:sticky;top:0;flex-wrap:wrap;gap:12px;padding:12px 18p
     <input type="hidden" name="html_type" value="simple">
     <button type="submit" class="btn-submit">Subscribe</button>
   </form>
-  <p><a href="https://57ff68f8.sibforms.com/v2/serve/MUIFAFBNX3cWbMS3aZlucLQA_idorVq7in5PTB4d3c2J3DJLdvFLwDijhBMkeU73t-VGkgVV5k3bk_FrVHtXnlKUbBnf95QkrCRpkcD_6e-3ttNSo5aAi11OATb2ts3Xr1afzbxTvmMLf7gDro5igpYF03AOekcgsk3nBGeI7iI8xgea7Xku7DPxdZXLaMzGsgr4gVDjiNrq6XBVVw==">Open the signup form in a separate page</a></p>
+  <p id="network-status" role="status" aria-live="polite" tabindex="-1"></p>
+  <p hidden id="network-return"><a href="#">Back to top</a></p>
+  <p id="network-alternative"><a href="https://57ff68f8.sibforms.com/v2/serve/MUIFAFBNX3cWbMS3aZlucLQA_idorVq7in5PTB4d3c2J3DJLdvFLwDijhBMkeU73t-VGkgVV5k3bk_FrVHtXnlKUbBnf95QkrCRpkcD_6e-3ttNSo5aAi11OATb2ts3Xr1afzbxTvmMLf7gDro5igpYF03AOekcgsk3nBGeI7iI8xgea7Xku7DPxdZXLaMzGsgr4gVDjiNrq6XBVVw==">Open the signup form in a separate page</a></p>
 </section>
 
 <section class="contact" id="contact">
@@ -423,6 +427,43 @@ body>nav.site-nav{position:sticky;top:0;flex-wrap:wrap;gap:12px;padding:12px 18p
 
 <script>
 (function(){const nav=document.querySelector('.site-nav'),button=nav.querySelector('.site-menu-toggle');function setOpen(open){nav.classList.toggle('menu-open',open);button.setAttribute('aria-expanded',String(open));button.textContent=open?'✕ Close menu':'☰ Menu'}nav.classList.add('menu-enhanced');setOpen(false);button.addEventListener('click',()=>setOpen(!nav.classList.contains('menu-open')));nav.querySelectorAll('.nav-links a,.nav-actions a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('menu-open')){setOpen(false);button.focus()}});window.matchMedia('(max-width:1100px)').addEventListener('change',()=>setOpen(false))})();
+</script>
+<script>
+(() => {
+  const form = document.querySelector('.network-form');
+  const button = form.querySelector('button[type="submit"]');
+  const status = document.getElementById('network-status');
+
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (button.disabled) return;
+    button.disabled = true;
+    status.textContent = 'Sending your signup…';
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new URLSearchParams(new FormData(form)),
+        credentials: 'omit'
+      });
+      const result = await response.json();
+      if (!response.ok || result.success !== true) {
+        status.textContent = 'Brevo could not accept this signup. Check your email address and consent, then try again.';
+        return;
+      }
+      form.reset();
+      form.hidden = true;
+      document.getElementById('network-alternative').hidden = true;
+      document.getElementById('network-return').hidden = false;
+      status.textContent = 'Thank you for joining the IREI Network. Please check your inbox for your confirmation email.';
+      status.focus();
+    } catch {
+      status.textContent = 'We could not verify your signup. Check your inbox first. If no confirmation arrives, try again or open the separate signup form below.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+  form.hidden = false;
+})();
 </script>
 </body>
 </html>
