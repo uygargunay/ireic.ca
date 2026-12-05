@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IREI Network</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#193b38;font:1rem/1.55 system-ui,sans-serif}main{max-width:40rem;margin:3rem auto;padding:clamp(1.2rem,4vw,3rem);background:white;border-top:4px solid #21625c}h1{font:2.25rem/1.15 Georgia,serif}a{color:#155b56}label,fieldset{display:block;margin:1rem 0}input:not([type=checkbox]),select,textarea{display:block;width:100%;padding:.65rem;border:1px solid #738582;border-radius:.25rem;font:inherit}button,.button{display:inline-block;background:#205a54;color:#fff;padding:.65rem 1rem;border:0;border-radius:.25rem;font:inherit;cursor:pointer;text-decoration:none}.secondary{display:inline-block;padding:.65rem}footer{border-top:1px solid #ccd7d4;margin-top:2rem;padding-top:1rem;font-size:.9rem}dt{font-weight:bold}
+</style></head><body><main><a href="/">IREI Canada</a>
+{% macro protect() %}<input type="hidden" name="csrf" value="{{ csrf }}">{% endmacro %}
+{% macro email() %}<label>Email address <input type="email" name="email" autocomplete="email" maxlength="254" required></label>{% endmacro %}
+{% if view=='join' %}
+<h1>Join the IREI Network</h1><form method="post">{{ protect() }}{{ email() }}
+<label>First name (optional)<input name="first_name" autocomplete="given-name" maxlength="200"></label>
+<label>Last name (optional)<input name="last_name" autocomplete="family-name" maxlength="200"></label>
+<label><input type="checkbox" name="consent" value="yes" required> {{ consent }}</label><button>Subscribe</button></form>
+{% elif view=='confirm' %}
+<h1>Confirm your subscription</h1><form method="post">{{ protect() }}<button>Confirm my email address</button></form>
+{% elif view=='welcome' %}
+<h1>You’re subscribed</h1><p>Help us understand your interests so we can share relevant resources and opportunities with you. Completing this profile is entirely optional.</p>
+<a class="button" href="{{ profile_link }}">Complete my profile</a><a class="secondary" href="/">Skip for now</a>
+{% elif view=='profile' %}
+<h1>Update my profile</h1><p>All fields are optional.</p><form method="post">{{ protect() }}
+{% for key,label in fields.items() %}<label>{{ label }}<input name="{{ key }}" value="{{ profile.get(key,'') }}" maxlength="500"></label>{% endfor %}<button>Save profile</button></form>
+{% elif view=='preferences' %}
+<h1>Manage my communication preferences</h1><form method="post">{{ protect() }}<fieldset><legend>Emails I’d like to receive</legend>
+{% for key,label in topics.items() %}<label><input type="checkbox" name="topics" value="{{ key }}" {{ 'checked' if key in selected }}> {{ label }}</label>{% endfor %}</fieldset><button>Save preferences</button></form>
+{% elif view=='unsubscribe' %}
+<h1>Unsubscribe</h1><p>Stop all future IREI Network campaign emails.</p><form method="post">{{ protect() }}<button>Unsubscribe from all</button></form>
+{% elif view=='expired' %}
+<h1>This link is no longer valid</h1><p><a href="/network/access">Email me fresh profile and preference links</a> or <a href="/network/join">restart signup</a>.</p>
+{% elif view=='access' %}
+<h1>Email me my Network links</h1><form method="post">{{ protect() }}{{ email() }}<button>Send links</button></form>
+{% elif view=='login' %}
+<h1>Network administrator sign-in</h1><p>{{ error }}</p><form method="post">{{ protect() }}<label>Password<input type="password" name="password" autocomplete="current-password" required></label><button>Sign in</button></form>
+{% elif view=='subscribers' %}
+<h1>Network subscribers</h1><a href="/network/admin/send-email">Send Email</a>
+{% for email,profile,selected in members %}<details><summary>{{ email }}</summary><dl>
+{% for key,label in fields.items() if profile.get(key) %}<dt>{{ label }}</dt><dd>{{ profile[key] }}</dd>{% endfor %}
+<dt>Email preferences</dt><dd>{% for topic in selected %}{{ topics[topic] }}{{ ", " if not loop.last }}{% else %}None selected{% endfor %}</dd></dl></details>{% else %}<p>No confirmed subscribers on this page.</p>{% endfor %}
+{% if next_id %}<a href="{{ url_for('subscribers', after=next_id) }}">Next subscribers</a>{% endif %}
+{% elif view=='admin' %}
+<h1>Send Email</h1><a href="/network/admin/subscribers">View subscribers and profiles</a><p>From IREI Network &lt;network@ireic.ca&gt;</p><form method="post">{{ protect() }}<input type="hidden" name="request_key" value="{{ key }}">
+<label>Audience<select name="topic">{% for key,label in topics.items() %}<option value="{{ key }}">{{ label }} ({{ counts.get(key,0) }})</option>{% endfor %}</select></label>
+<label>Subject<input name="subject" maxlength="180" required></label><label>Message<textarea name="body" rows="9" maxlength="20000" required></textarea></label>
+<p>Profile, preference and unsubscribe links are added to each email.</p><button>Queue campaign</button></form>
+<h2>Recent campaigns</h2><ul>{% for row in history %}<li>#{{ row.id }} {{ row.subject }} · {{ row.n }} {{ row.status or 'recipients' }}</li>{% else %}<li>No campaigns yet.</li>{% endfor %}</ul>
+<form method="post" action="/network/admin/logout">{{ protect() }}<button>Sign out</button></form>
+{% else %}<h1>IREI Network</h1><p>{{ message }}</p>{% endif %}
+<footer>Impact Real Estate Infrastructure Canada Corp.<br>{{ address }}<br><a href="mailto:network@ireic.ca">network@ireic.ca</a></footer></main></body></html>

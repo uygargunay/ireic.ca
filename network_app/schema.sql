@@ -1,0 +1,23 @@
+PRAGMA journal_mode=WAL;
+CREATE TABLE IF NOT EXISTS members(
+ id INTEGER PRIMARY KEY, email TEXT NOT NULL UNIQUE COLLATE NOCASE,
+ active INTEGER NOT NULL DEFAULT 0, generation INTEGER NOT NULL DEFAULT 0,
+ pending TEXT, requested INTEGER, consent_text TEXT, pending_names TEXT,
+ profile TEXT NOT NULL DEFAULT '{}', topics TEXT NOT NULL DEFAULT '["general"]'
+);
+CREATE TABLE IF NOT EXISTS consent_log(
+ id INTEGER PRIMARY KEY, member INTEGER NOT NULL REFERENCES members, event TEXT NOT NULL,
+ at INTEGER NOT NULL, source TEXT NOT NULL, wording TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS campaigns(
+ id INTEGER PRIMARY KEY, request_key TEXT NOT NULL UNIQUE, topic TEXT NOT NULL,
+ subject TEXT NOT NULL, body TEXT NOT NULL, created INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS deliveries(
+ id INTEGER PRIMARY KEY, member INTEGER NOT NULL REFERENCES members,
+ generation INTEGER NOT NULL, kind TEXT NOT NULL, nonce TEXT, campaign INTEGER REFERENCES campaigns,
+ status TEXT NOT NULL DEFAULT 'queued', updated INTEGER NOT NULL, attempts INTEGER NOT NULL DEFAULT 0,
+ UNIQUE(campaign,member)
+);
+CREATE INDEX IF NOT EXISTS delivery_queue ON deliveries(status,id);
+CREATE TABLE IF NOT EXISTS limits(bucket TEXT PRIMARY KEY, count INTEGER NOT NULL, expires INTEGER NOT NULL);
