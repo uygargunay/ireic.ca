@@ -121,7 +121,12 @@
     .contact > .contact-inner > p { font-family: 'Karla', sans-serif; font-size: 16px; line-height: 1.8; color: rgba(255,255,255,0.55); font-weight: 300; margin-bottom: 44px; }
     #network { padding: clamp(48px, 7vw, 88px) 16px; text-align: center; scroll-margin-top: 90px; }
     #network h2 { margin-bottom: 24px; font: 700 clamp(28px, 3.5vw, 44px)/1.2 'Libre Baskerville', serif; color: var(--teal-dark); }
-    #network iframe { display: block; width: 100%; max-width: 540px; margin: 0 auto 16px; border: 0; }
+    .network-form { max-width: 540px; margin: 18px auto; display: grid; gap: 14px; text-align: left; font-family: 'Karla', sans-serif; }
+    .network-form .names { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+    .network-form input:not([type=checkbox]):not([hidden]) { display: block; width: 100%; margin-top: 4px; padding: 7px 10px; font: inherit; border: 1px solid #758781; border-radius: 3px; background: white; }
+    .network-form .btn-submit { justify-self: start; }
+    #network .intro { max-width: 560px; margin: auto; line-height: 1.55; }
+    @media (max-width: 400px) { .network-form .names { grid-template-columns: 1fr; } }
     #network a { color: var(--teal-dark); }
     .contact-form { display: flex; flex-direction: column; gap: 14px; text-align: left; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -334,7 +339,19 @@ body>nav.site-nav{position:sticky;top:0;flex-wrap:wrap;gap:12px;padding:12px 18p
 <section class="jobs-section" id="work-with-irei"><div class="jobs-wrap"><span class="s-label">Work With IREI</span><h2>Build with us.</h2><p class="listing-intro">We are carefully growing our team. Explore our paid, part-time / fractional opportunities across Canada, with flexible start dates and no fixed application deadline.</p><div class="job-grid"><a class="job-card" href="real-estate-strategy-underwriting-lead.html"><span class="s-label">8–12 hours / week</span><h3>Real Estate Strategy &amp; Underwriting Lead</h3><p>Apply real estate finance, underwriting and analytical judgment to strengthen mission-driven real estate.</p><p>Remote within Canada · Paid fractional role</p><span class="view">View position →</span></a><a class="job-card" href="operations-finance-governance-lead.html"><span class="s-label">10–15 hours / week</span><h3>Operations, Finance &amp; Governance Lead</h3><p>Build IREI’s operating capacity through financial discipline, governance, accountability and team coordination.</p><p>Remote within Canada · Paid fractional role</p><span class="view">View position →</span></a></div><p style="margin-top:28px"><a href="work-with-irei.html" style="color:var(--teal)">All opportunities / Toutes les possibilités →</a></p></div></section>
 <section id="network" aria-labelledby="network-heading">
   <h2 id="network-heading">Join the IREI Network</h2>
-  <iframe src="https://57ff68f8.sibforms.com/v2/serve/MUIFAFBNX3cWbMS3aZlucLQA_idorVq7in5PTB4d3c2J3DJLdvFLwDijhBMkeU73t-VGkgVV5k3bk_FrVHtXnlKUbBnf95QkrCRpkcD_6e-3ttNSo5aAi11OATb2ts3Xr1afzbxTvmMLf7gDro5igpYF03AOekcgsk3nBGeI7iI8xgea7Xku7DPxdZXLaMzGsgr4gVDjiNrq6XBVVw==" title="IREI Network email signup form" width="540" height="720" loading="lazy"></iframe>
+  <p class="intro">Sign up for IREI updates, financial and investment education, podcast and event announcements, consultations, and opportunities to volunteer or collaborate.</p>
+  <form class="network-form" method="post" action="https://57ff68f8.sibforms.com/v2/serve/MUIFAFBNX3cWbMS3aZlucLQA_idorVq7in5PTB4d3c2J3DJLdvFLwDijhBMkeU73t-VGkgVV5k3bk_FrVHtXnlKUbBnf95QkrCRpkcD_6e-3ttNSo5aAi11OATb2ts3Xr1afzbxTvmMLf7gDro5igpYF03AOekcgsk3nBGeI7iI8xgea7Xku7DPxdZXLaMzGsgr4gVDjiNrq6XBVVw==">
+    <div class="names">
+      <label>First name (optional)<input type="text" name="FIRSTNAME" autocomplete="given-name"></label>
+      <label>Last name (optional)<input type="text" name="LASTNAME" autocomplete="family-name"></label>
+    </div>
+    <label>Email address<input type="email" name="EMAIL" autocomplete="email" required></label>
+    <label><input type="checkbox" name="OPT_IN" value="1" required> I agree to receive IREI Network emails from Impact Real Estate Infrastructure Canada Corp. I can unsubscribe at any time.</label>
+    <input type="text" name="email_address_check" hidden tabindex="-1" autocomplete="off">
+    <input type="hidden" name="locale" value="en">
+    <input type="hidden" name="html_type" value="simple">
+    <button type="submit" class="btn-submit">Subscribe</button>
+  </form>
   <p><a href="https://57ff68f8.sibforms.com/v2/serve/MUIFAFBNX3cWbMS3aZlucLQA_idorVq7in5PTB4d3c2J3DJLdvFLwDijhBMkeU73t-VGkgVV5k3bk_FrVHtXnlKUbBnf95QkrCRpkcD_6e-3ttNSo5aAi11OATb2ts3Xr1afzbxTvmMLf7gDro5igpYF03AOekcgsk3nBGeI7iI8xgea7Xku7DPxdZXLaMzGsgr4gVDjiNrq6XBVVw==">Open the signup form in a separate page</a></p>
 </section>
 
