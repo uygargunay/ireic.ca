@@ -119,6 +119,10 @@
     .contact h2 { font-family: 'Libre Baskerville', serif; font-size: clamp(28px, 3.5vw, 44px); font-weight: 700; line-height: 1.2; color: white; margin-bottom: 20px; }
     .contact h2 em { font-style: italic; color: var(--gold-warm); }
     .contact > .contact-inner > p { font-family: 'Karla', sans-serif; font-size: 16px; line-height: 1.8; color: rgba(255,255,255,0.55); font-weight: 300; margin-bottom: 44px; }
+    #network .contact-inner { display: grid; justify-items: center; gap: 20px; }
+    #network h2, #network p, #network .btn-submit { margin: 0; }
+    #network .btn-submit { display: inline-flex; justify-content: center; text-align: center; text-decoration: none; }
+    #network a[href^="mailto:"] { color: var(--gold-warm); }
     .contact-form { display: flex; flex-direction: column; gap: 14px; text-align: left; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .fg { display: flex; flex-direction: column; gap: 7px; }
