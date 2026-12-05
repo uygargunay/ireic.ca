@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from email_validator import EmailNotValidError, validate_email
-from flask import Flask, abort, redirect, render_template, request, session, url_for
+from flask import Flask, abort, redirect, render_template, send_from_directory, request, session, url_for
 from itsdangerous import BadSignature, URLSafeTimedSerializer
 
 ROOT = Path(__file__).resolve().parent
@@ -94,7 +94,7 @@ def check_post():
 def headers(response):
     response.headers.update({"Cache-Control": "no-store", "Referrer-Policy": "no-referrer",
                              "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY",
-                             "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"})
+                             "Content-Security-Policy": "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"})
     return response
 
 
@@ -238,3 +238,7 @@ def subscribers():
                                WHERE active=1 AND id>? ORDER BY id LIMIT 51""", (cursor,)))
     members = [(r["email"], json.loads(r["profile"]), json.loads(r["topics"])) for r in rows[:50]]
     return page("subscribers", members=members, next_id=rows[49]["id"] if len(rows)>50 else None)
+
+@app.get("/network/brand/logo.webp")
+def brand_logo():
+    return send_from_directory(ROOT.parent / "assets", "irei-logo.webp")

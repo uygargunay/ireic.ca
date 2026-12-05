@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IREI Network</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#193b38;font:1rem/1.55 system-ui,sans-serif}main{max-width:40rem;margin:3rem auto;padding:clamp(1.2rem,4vw,3rem);background:white;border-top:4px solid #21625c}h1{font:2.25rem/1.15 Georgia,serif}a{color:#155b56}label,fieldset{display:block;margin:1rem 0}input:not([type=checkbox]),select,textarea{display:block;width:100%;padding:.65rem;border:1px solid #738582;border-radius:.25rem;font:inherit}button,.button{display:inline-block;background:#205a54;color:#fff;padding:.65rem 1rem;border:0;border-radius:.25rem;font:inherit;cursor:pointer;text-decoration:none}.secondary{display:inline-block;padding:.65rem}footer{border-top:1px solid #ccd7d4;margin-top:2rem;padding-top:1rem;font-size:.9rem}dt{font-weight:bold}
-</style></head><body><main><a href="/">IREI Canada</a>
+</style></head><body><main><a href="/"><img src="/network/brand/logo.webp" width="64" height="64" alt="Impact Real Estate Infrastructure Canada home"></a>
 {% macro protect() %}<input type="hidden" name="csrf" value="{{ csrf }}">{% endmacro %}
 {% macro email() %}<label>Email address <input type="email" name="email" autocomplete="email" maxlength="254" required></label>{% endmacro %}
 {% if view=='join' %}
