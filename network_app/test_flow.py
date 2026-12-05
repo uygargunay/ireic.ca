@@ -7,7 +7,8 @@ from email import policy
 from email.parser import BytesParser
 from urllib.parse import urlsplit
 from unittest.mock import patch
-from werkzeug.security import generate_password_hash
+from pathlib import Path
+import json
 from aiosmtpd.controller import Controller
 
 
@@ -34,11 +35,12 @@ class Flow(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         env = patch.dict(os.environ, NETWORK_DB=tmp.name+"/test.sqlite",
                          NETWORK_ORIGIN="https://localhost",NETWORK_SECRET="test"*16,
-                         NETWORK_ADMIN_HASH=generate_password_hash("test-password"),
                          NETWORK_MAILING_ADDRESS="Test mailing address",NETWORK_SMTP_HOST="127.0.0.1",
                          NETWORK_SMTP_MODE="local",NETWORK_SMTP_PORT=str(port),NETWORK_SMTP_USER="")
         env.start()
         self.addCleanup(env.stop)
+        os.environ.pop("NETWORK_ADMIN_PASSWORD", None)
+        (Path(tmp.name) / "network-settings.json").write_text(json.dumps({"admin_password":"test-password"}))
         from .app import app, database, initialize
         from .worker import send_one
         initialize()
@@ -75,7 +77,8 @@ class Flow(unittest.TestCase):
         self.assertIn("Skip for now",post(confirm,{}).text)
         self.assertEqual(get(confirm).status_code,410)
         self.assertEqual(get("/network/admin/send-email").status_code,302)
-        post("/network/admin/login",{"password":"test-password"})
+        self.assertEqual(post("/network/admin/login",{"password":"wrong"}).status_code,401)
+        self.assertEqual(post("/network/admin/login",{"password":"test-password"}).status_code,302)
         queue("general")
         self.assertTrue(send_one())
         self.assertFalse(send_one())

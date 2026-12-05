@@ -13,7 +13,6 @@ from urllib.parse import urlsplit
 from email_validator import EmailNotValidError, validate_email
 from flask import Flask, abort, redirect, render_template, request, session, url_for
 from itsdangerous import BadSignature, URLSafeTimedSerializer
-from werkzeug.security import check_password_hash
 
 ROOT = Path(__file__).resolve().parent
 SENDER = "network@ireic.ca"
@@ -33,12 +32,18 @@ app.config.update(SECRET_KEY=os.environ["NETWORK_SECRET"], SESSION_COOKIE_NAME="
                   PERMANENT_SESSION_LIFETIME=timedelta(hours=4), MAX_CONTENT_LENGTH=65536)
 ORIGIN = os.environ["NETWORK_ORIGIN"].rstrip("/")
 ADDRESS = os.environ["NETWORK_MAILING_ADDRESS"].strip()
-ADMIN_HASH = os.environ["NETWORK_ADMIN_HASH"]
 DB = Path(os.environ["NETWORK_DB"]).resolve()
 if len(app.secret_key) < 32 or not ADDRESS or urlsplit(ORIGIN).scheme != "https" or not urlsplit(ORIGIN).hostname:
     raise ValueError("Set a strong NETWORK_SECRET, HTTPS NETWORK_ORIGIN and physical mailing address.")
 if DB.is_relative_to(ROOT.parent):
     raise ValueError("Store NETWORK_DB outside the website directory.")
+# The private settings file lives beside the database, outside the website tree.
+ADMIN_PASSWORD = os.environ.get("NETWORK_ADMIN_PASSWORD")
+if ADMIN_PASSWORD is None:
+    config_path = DB.parent / "network-settings.json"
+    ADMIN_PASSWORD = json.loads(config_path.read_text(encoding="utf-8-sig")).get("admin_password")
+if not isinstance(ADMIN_PASSWORD, str) or not ADMIN_PASSWORD.strip():
+    raise ValueError("Set admin_password in the private network-settings.json file.")
 signer = URLSafeTimedSerializer(app.secret_key, salt="network-member-v1")
 now = lambda: int(time.time())
 
@@ -181,7 +186,7 @@ def login():
         with database() as db:
             if limited(db, "login:"+str(request.remote_addr), 10, 900):
                 return page("message", message="Please try again in 15 minutes."), 429
-        if check_password_hash(ADMIN_HASH, request.form.get("password","")):
+        if hmac.compare_digest(ADMIN_PASSWORD.encode(), request.form.get("password","").encode()):
             session.clear()
             session.permanent = True
             session["admin"] = True

@@ -17,13 +17,22 @@ Run the application with Python 3.11+ on one persistent host. The web process an
 | NETWORK_ORIGIN | Public HTTPS origin, e.g. https://ireic.ca |
 | NETWORK_DB | Absolute path outside the website directory, in a private durable folder writable by the service account |
 | NETWORK_SECRET | Persistent random signing key. Generate with `python -c "import secrets; print(secrets.token_urlsafe(48))"` |
-| NETWORK_ADMIN_HASH | Generate with `python -c "import getpass; from werkzeug.security import generate_password_hash; print(generate_password_hash(getpass.getpass()))"` |
 | NETWORK_MAILING_ADDRESS | IREI's actual business mailing address for signup and email footers |
 | NETWORK_SMTP_HOST, NETWORK_SMTP_PORT | Mail provider's authenticated submission host and port |
 | NETWORK_SMTP_MODE | starttls (typically 587) or tls (typically 465) |
 | NETWORK_SMTP_USER, NETWORK_SMTP_PASSWORD | Provider credentials authorized for network@ireic.ca |
 | NETWORK_PORT | Optional web listener port, default 8081 |
 | NETWORK_BATCH_SIZE | Optional maximum messages per worker run, default 50. Set to the provider's permitted rate and schedule |
+
+Create a file named `network-settings.json` in the same private folder as the SQLite database. Enter your chosen admin password directly and save the file. Replace the example text below. Keep the file outside the public website and out of Git. Restart the application after changing it.
+
+```json
+{
+  "admin_password": "replace with your own password"
+}
+```
+
+Hosts with a private environment settings panel can alternatively set `NETWORK_ADMIN_PASSWORD`; that setting takes precedence over the file.
 
 3. Start `python -m network_app.serve` as a supervised service. It initializes the database and binds to loopback. Forward HTTPS requests under `/network/` to this listener with the complete path and query. Keep static paths with the existing web server. Terminate HTTPS at the proxy. Exclude personal link paths from access logs and analytics. Apply client-level throttling at the proxy. The application additionally throttles by address and by the immediate peer (which may be the proxy).
 4. Schedule `python -m network_app.worker` every minute from the repository root using the same environment. Configure one scheduled instance with overlapping runs disabled. Both commands create the schema on first use. Restrict database, journal and backup files to authorized service accounts. Take consistent backups using SQLite's backup API or the SQLite shell's .backup command.
